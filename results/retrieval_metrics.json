@@ -1,0 +1,398 @@
+{
+  "open": {
+    "A": {
+      "all": {
+        "n": 60,
+        "hit1": 0.36666666666666664,
+        "hit5": 0.5666666666666667,
+        "dochit5": 0.9166666666666666
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.2631578947368421,
+        "hit5": 0.42105263157894735,
+        "dochit5": 0.9473684210526315
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.44,
+        "hit5": 0.68,
+        "dochit5": 0.92
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.375,
+        "hit5": 0.5625,
+        "dochit5": 0.875
+      },
+      "label": "A: text RAG",
+      "avg_query_s": 0.04727333333333333,
+      "other_company_top1": 7
+    },
+    "B": {
+      "all": {
+        "n": 60,
+        "hit1": 0.3,
+        "hit5": 0.6666666666666666,
+        "dochit5": 0.9666666666666667
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.2631578947368421,
+        "hit5": 0.5263157894736842,
+        "dochit5": 0.9473684210526315
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.32,
+        "hit5": 0.8,
+        "dochit5": 0.96
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.3125,
+        "hit5": 0.625,
+        "dochit5": 1.0
+      },
+      "label": "B: detect + summarize",
+      "avg_query_s": 0.04706166666666667,
+      "other_company_top1": 5
+    },
+    "C1": {
+      "all": {
+        "n": 60,
+        "hit1": 0.25,
+        "hit5": 0.5166666666666667,
+        "dochit5": 0.8833333333333333
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.05263157894736842,
+        "hit5": 0.3157894736842105,
+        "dochit5": 0.8947368421052632
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.16,
+        "hit5": 0.44,
+        "dochit5": 0.8
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.625,
+        "hit5": 0.875,
+        "dochit5": 1.0
+      },
+      "label": "C1: PixelRAG (base)",
+      "avg_query_s": 0.07109,
+      "other_company_top1": 12
+    },
+    "C2": {
+      "all": {
+        "n": 60,
+        "hit1": 0.26666666666666666,
+        "hit5": 0.55,
+        "dochit5": 0.85
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.05263157894736842,
+        "hit5": 0.2631578947368421,
+        "dochit5": 0.7894736842105263
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.2,
+        "hit5": 0.48,
+        "dochit5": 0.8
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.625,
+        "hit5": 1.0,
+        "dochit5": 1.0
+      },
+      "label": "C2: PixelRAG + paper LoRA",
+      "avg_query_s": 0.07169666666666667,
+      "other_company_top1": 14
+    },
+    "D": {
+      "all": {
+        "n": 60,
+        "hit1": 0.38333333333333336,
+        "hit5": 0.6166666666666667,
+        "dochit5": 0.8833333333333333
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.21052631578947367,
+        "hit5": 0.5789473684210527,
+        "dochit5": 0.9473684210526315
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.2,
+        "hit5": 0.4,
+        "dochit5": 0.76
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.875,
+        "hit5": 1.0,
+        "dochit5": 1.0
+      },
+      "label": "D: ColQwen2.5",
+      "avg_query_s": 0.15373,
+      "other_company_top1": 14
+    },
+    "E": {
+      "all": {
+        "n": 60,
+        "hit1": 0.3333333333333333,
+        "hit5": 0.6166666666666667,
+        "dochit5": 0.9333333333333333
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.10526315789473684,
+        "hit5": 0.3684210526315789,
+        "dochit5": 0.8947368421052632
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.4,
+        "hit5": 0.64,
+        "dochit5": 0.92
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.5,
+        "hit5": 0.875,
+        "dochit5": 1.0
+      },
+      "label": "E: hybrid, RRF of B + C2",
+      "avg_query_s": 0.11875833333333333,
+      "other_company_top1": 7
+    }
+  },
+  "company": {
+    "A": {
+      "all": {
+        "n": 60,
+        "hit1": 0.4,
+        "hit5": 0.6166666666666667,
+        "dochit5": 0.9666666666666667
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.3684210526315789,
+        "hit5": 0.5263157894736842,
+        "dochit5": 1.0
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.44,
+        "hit5": 0.72,
+        "dochit5": 1.0
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.375,
+        "hit5": 0.5625,
+        "dochit5": 0.875
+      },
+      "label": "A: text RAG",
+      "avg_query_s": 0.046725
+    },
+    "B": {
+      "all": {
+        "n": 60,
+        "hit1": 0.31666666666666665,
+        "hit5": 0.6833333333333333,
+        "dochit5": 1.0
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.3157894736842105,
+        "hit5": 0.5789473684210527,
+        "dochit5": 1.0
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.32,
+        "hit5": 0.8,
+        "dochit5": 1.0
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.3125,
+        "hit5": 0.625,
+        "dochit5": 1.0
+      },
+      "label": "B: detect + summarize",
+      "avg_query_s": 0.047830000000000004
+    },
+    "C1": {
+      "all": {
+        "n": 60,
+        "hit1": 0.31666666666666665,
+        "hit5": 0.6333333333333333,
+        "dochit5": 0.9833333333333333
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.15789473684210525,
+        "hit5": 0.47368421052631576,
+        "dochit5": 1.0
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.24,
+        "hit5": 0.6,
+        "dochit5": 0.96
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.625,
+        "hit5": 0.875,
+        "dochit5": 1.0
+      },
+      "label": "C1: PixelRAG (base)",
+      "avg_query_s": 0.07142166666666667
+    },
+    "C2": {
+      "all": {
+        "n": 60,
+        "hit1": 0.3333333333333333,
+        "hit5": 0.7166666666666667,
+        "dochit5": 0.9833333333333333
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.10526315789473684,
+        "hit5": 0.5263157894736842,
+        "dochit5": 1.0
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.32,
+        "hit5": 0.68,
+        "dochit5": 0.96
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.625,
+        "hit5": 1.0,
+        "dochit5": 1.0
+      },
+      "label": "C2: PixelRAG + paper LoRA",
+      "avg_query_s": 0.07204833333333333
+    },
+    "D": {
+      "all": {
+        "n": 60,
+        "hit1": 0.48333333333333334,
+        "hit5": 0.6833333333333333,
+        "dochit5": 0.9666666666666667
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.3157894736842105,
+        "hit5": 0.6842105263157895,
+        "dochit5": 0.9473684210526315
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.36,
+        "hit5": 0.48,
+        "dochit5": 0.96
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.875,
+        "hit5": 1.0,
+        "dochit5": 1.0
+      },
+      "label": "D: ColQwen2.5",
+      "avg_query_s": 0.11214666666666666
+    },
+    "E": {
+      "all": {
+        "n": 60,
+        "hit1": 0.35,
+        "hit5": 0.7166666666666667,
+        "dochit5": 1.0
+      },
+      "text": {
+        "n": 19,
+        "hit1": 0.15789473684210525,
+        "hit5": 0.5263157894736842,
+        "dochit5": 1.0
+      },
+      "table": {
+        "n": 25,
+        "hit1": 0.4,
+        "hit5": 0.76,
+        "dochit5": 1.0
+      },
+      "chart": {
+        "n": 16,
+        "hit1": 0.5,
+        "hit5": 0.875,
+        "dochit5": 1.0
+      },
+      "label": "E: hybrid, RRF of B + C2",
+      "avg_query_s": 0.11987833333333334
+    }
+  },
+  "costs": {
+    "A": {
+      "build_s": 958.6,
+      "index_bytes": 20760550,
+      "index_note": "chunk text + fp16 vectors",
+      "api_usd": 0.0,
+      "label": "A: text RAG"
+    },
+    "B": {
+      "build_s": 8444.5,
+      "index_bytes": 26912291,
+      "extra_bytes": 174918774,
+      "extra_note": "table/figure crops",
+      "index_note": "A's index + summary vectors",
+      "api_usd": 0.443,
+      "label": "B: detect + summarize"
+    },
+    "C1": {
+      "build_s": 2937.0,
+      "index_bytes": 6037802,
+      "extra_bytes": 757019961,
+      "extra_note": "200-dpi page JPEGs + 12 MB upstream FAISS file, unused by numpy search",
+      "index_note": "fp16 page vectors + metadata",
+      "api_usd": 0.0,
+      "label": "C1: PixelRAG (base)"
+    },
+    "C2": {
+      "build_s": 2716.7999999999997,
+      "index_bytes": 6001562,
+      "extra_bytes": 4266572811,
+      "extra_note": "merged LoRA model copy (page JPEGs shared with C1)",
+      "index_note": "fp16 page vectors (reuses C1 renders)",
+      "api_usd": 0.0,
+      "label": "C2: PixelRAG + paper LoRA"
+    },
+    "D": {
+      "build_s": 7796.0,
+      "index_bytes": 281052500,
+      "index_note": "multi-vector page embeddings",
+      "api_usd": 0.0,
+      "label": "D: ColQwen2.5"
+    },
+    "E": {
+      "build_s": null,
+      "index_bytes": 32913853,
+      "index_note": "no index of its own: B's + C2's",
+      "api_usd": 0.0,
+      "label": "E: hybrid, RRF of B + C2"
+    }
+  }
+}

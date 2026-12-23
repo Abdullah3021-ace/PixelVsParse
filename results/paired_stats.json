@@ -1,0 +1,227 @@
+{
+  "note": "Company-filter answers after results/label_overrides.json. Correct = final label CORRECT. Paired bootstrap: 10000 resamples of the questions, numpy default_rng(0), percentile CI. Exact two-sided McNemar on the discordant questions. holm_p: Holm adjustment over the 10 non-oracle comparisons.",
+  "overrides_applied": [
+    {
+      "method": "A",
+      "id": "fb_01911",
+      "judge_label": "WRONG",
+      "label": "CORRECT"
+    },
+    {
+      "method": "B",
+      "id": "fb_01911",
+      "judge_label": "CORRECT",
+      "label": "CORRECT"
+    },
+    {
+      "method": "C2",
+      "id": "fb_01911",
+      "judge_label": "CORRECT",
+      "label": "CORRECT"
+    },
+    {
+      "method": "E",
+      "id": "fb_01911",
+      "judge_label": "WRONG",
+      "label": "CORRECT"
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_01911",
+      "judge_label": "CORRECT",
+      "label": "CORRECT"
+    }
+  ],
+  "pairs": [
+    {
+      "first": "B",
+      "second": "A",
+      "first_correct": 40,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 0.0,
+      "ci95_pp": [
+        -10.0,
+        10.0
+      ],
+      "first_only": 5,
+      "second_only": 5,
+      "mcnemar_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "first": "C1",
+      "second": "A",
+      "first_correct": 41,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 1.6666666666666667,
+      "ci95_pp": [
+        -11.666666666666666,
+        15.0
+      ],
+      "first_only": 9,
+      "second_only": 8,
+      "mcnemar_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "first": "C2",
+      "second": "A",
+      "first_correct": 48,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 13.333333333333334,
+      "ci95_pp": [
+        0.0,
+        26.666666666666668
+      ],
+      "first_only": 13,
+      "second_only": 5,
+      "mcnemar_p": 0.09625244140625,
+      "holm_p": 0.86627197265625
+    },
+    {
+      "first": "D",
+      "second": "A",
+      "first_correct": 43,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 5.0,
+      "ci95_pp": [
+        -10.0,
+        20.0
+      ],
+      "first_only": 12,
+      "second_only": 9,
+      "mcnemar_p": 0.6636238098144531,
+      "holm_p": 1.0
+    },
+    {
+      "first": "E",
+      "second": "A",
+      "first_correct": 46,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 10.0,
+      "ci95_pp": [
+        -3.3333333333333335,
+        23.333333333333332
+      ],
+      "first_only": 11,
+      "second_only": 5,
+      "mcnemar_p": 0.210113525390625,
+      "holm_p": 1.0
+    },
+    {
+      "first": "C1",
+      "second": "B",
+      "first_correct": 41,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 1.6666666666666667,
+      "ci95_pp": [
+        -13.333333333333334,
+        16.666666666666664
+      ],
+      "first_only": 12,
+      "second_only": 11,
+      "mcnemar_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "first": "C2",
+      "second": "B",
+      "first_correct": 48,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 13.333333333333334,
+      "ci95_pp": [
+        -0.04166666666662877,
+        28.333333333333332
+      ],
+      "first_only": 14,
+      "second_only": 6,
+      "mcnemar_p": 0.11531829833984375,
+      "holm_p": 0.92254638671875
+    },
+    {
+      "first": "D",
+      "second": "B",
+      "first_correct": 43,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 5.0,
+      "ci95_pp": [
+        -10.0,
+        20.0
+      ],
+      "first_only": 13,
+      "second_only": 10,
+      "mcnemar_p": 0.6776394844055176,
+      "holm_p": 1.0
+    },
+    {
+      "first": "E",
+      "second": "B",
+      "first_correct": 46,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 10.0,
+      "ci95_pp": [
+        -3.3333333333333335,
+        23.333333333333332
+      ],
+      "first_only": 11,
+      "second_only": 5,
+      "mcnemar_p": 0.210113525390625,
+      "holm_p": 1.0
+    },
+    {
+      "first": "C2",
+      "second": "C1",
+      "first_correct": 48,
+      "second_correct": 41,
+      "n": 60,
+      "diff_pp": 11.666666666666666,
+      "ci95_pp": [
+        5.0,
+        20.0
+      ],
+      "first_only": 7,
+      "second_only": 0,
+      "mcnemar_p": 0.015625,
+      "holm_p": 0.15625
+    },
+    {
+      "first": "ORACLE",
+      "second": "A",
+      "first_correct": 59,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 31.666666666666664,
+      "ci95_pp": [
+        20.0,
+        43.333333333333336
+      ],
+      "first_only": 19,
+      "second_only": 0,
+      "mcnemar_p": 3.814697265625e-06
+    },
+    {
+      "first": "ORACLE",
+      "second": "B",
+      "first_correct": 59,
+      "second_correct": 40,
+      "n": 60,
+      "diff_pp": 31.666666666666664,
+      "ci95_pp": [
+        20.0,
+        43.333333333333336
+      ],
+      "first_only": 19,
+      "second_only": 0,
+      "mcnemar_p": 3.814697265625e-06
+    }
+  ]
+}

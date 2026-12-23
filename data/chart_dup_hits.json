@@ -1,0 +1,179 @@
+{
+ "chart_01": {
+  "answer": "$27.6 billion",
+  "question": "According to Verizon's 4Q 2022 earnings presentation, how much of Verizon's 4Q 2022 total revenue came from 'Service & other' (in $ billions)?",
+  "hits": [
+   {
+    "doc": "VERIZON_2022_10K.pdf",
+    "page": 33,
+    "match": "27,605",
+    "context": "elling, general and administrative expense 8,284 8,324 (40) (0.5) Depreciation and amortization expense 4,312 4,084 228 5.6 Total Operating Expenses $ 28,441 $ 27,605 $ 836 3.0 Cost of Services Cost of services decreased during 2022 compared to 2021 primarily due to: • a decrease in regulatory fees of $226 million primarily "
+   },
+   {
+    "doc": "VERIZON_2022_10K.pdf",
+    "page": 101,
+    "match": "27,605",
+    "context": "5,067 Selling, general and administrative expense 16,562 8,324 24,886 Depreciation and amortization expense 11,679 4,084 15,763 Total Operating Expenses 65,345 27,605 92,950 Operating Income $ 29,955 $ 3,437 $ 33,392 (1) Other revenue includes fees that partially recover the direct and indirect costs of complying with regula"
+   }
+  ]
+ },
+ "chart_02": {
+  "answer": "$68.5 billion",
+  "question": "According to Verizon's 4Q 2022 earnings presentation, what was Verizon's Total Wireless service revenue for full-year 2021 (in $ billions)?",
+  "hits": []
+ },
+ "chart_03": {
+  "answer": "22%",
+  "question": "In AES's fourth quarter and full year 2022 financial review, what percentage of AES's 12.2 GW backlog under long-term PPAs is energy storage?",
+  "hits": []
+ },
+ "chart_04": {
+  "answer": "55%",
+  "question": "In AES's fourth quarter and full year 2022 financial review, what share of the 12.2 GW backlog was signed but not yet under construction?",
+  "hits": []
+ },
+ "chart_05": {
+  "answer": "11.2 GW",
+  "question": "How many GW of AES's development pipeline (as of December 31, 2022) are located in CAISO?",
+  "hits": []
+ },
+ "chart_06": {
+  "answer": "2.8 GW",
+  "question": "According to AES's PPA signings chart in its Q4 2022 financial review, how many GW of PPAs did AES sign in 2019?",
+  "hits": []
+ },
+ "chart_07": {
+  "answer": "$749 million",
+  "question": "In AES's 2022 parent capital allocation, how much discretionary cash was used for investments in subsidiaries (in $ millions)?",
+  "hits": []
+ },
+ "chart_08": {
+  "answer": "$900 million",
+  "question": "As of December 31, 2022, how much of AES's recourse debt matures in 2025 (in $ millions)?",
+  "hits": [
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 110,
+    "match": "900",
+    "context": "ces $ 17,428 $ 9,237 $ 14,966 Cash Uses: Repayments under the revolving credit facilities $ (4,687) $ (2,420) $ (2,479) Capital expenditures (4,551) (2,116) (1,900) Repayments of non-recourse debt (3,144) (2,012) (4,136) Purchase of short-term investments (1,492) (519) (653) Acquisitions of noncontrolling interests (602) "
+   },
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 166,
+    "match": "900",
+    "context": "ons): Interest Rate Final Maturity December 31, 2022 December 31, 2021 Senior Variable Rate Term Loan SOFR + 1.125% 2024 200 — Senior Unsecured Note 3.30% 2025 900 900 Drawings on revolving credit facility SOFR + 1.75% 2027 325 365 Senior Unsecured Note 1.375% 2026 800 800 Senior Unsecured Note 3.95% 2030 700 700 Senior U"
+   },
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 167,
+    "match": "900",
+    "context": "163 | Notes to Consolidated Financial Statements—(Continued) | December 31, 2022, 2021 and 2020 December 31, Net Principal Amounts Due 2023 $ — 2024 200 2025 900 2026 800 2027 325 Thereafter 1,700 Unamortized (discount) premium & debt issuance (costs), net (31) Total recourse debt $ 3,894 In September 2022, AES executed"
+   },
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 218,
+    "match": "900",
+    "context": "Payable ($ in millions) December 31, Interest Rate Maturity 2022 2021 Senior Variable Rate Term Loan SOFR + 1.125% 2024 200 — Senior Unsecured Note 3.300% 2025 900 900 Drawings on revolving credit facility SOFR + 1.75% 2027 325 365 Senior Unsecured Note 1.375% 2026 800 800 Senior Unsecured Note 3.95% 2030 700 700 Senior U"
+   }
+  ]
+ },
+ "chart_09": {
+  "answer": "$4,975 million (26% of non-recourse debt)",
+  "question": "As of December 31, 2022, how much of AES's non-recourse debt was at its Utilities businesses (in $ millions)?",
+  "hits": [
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 4,
+    "match": "4.9",
+    "context": "n the Use of Coastal and Estuarine Waters for Power Plant Cooling OVEC Ohio Valley Electric Corporation, an electric generating company in which AES Ohio has a 4.9% interest Parent Company The AES Corporation PCU Performance Cash Units Pet Coke Petroleum Coke PJM PJM Interconnection, LLC PPA Power Purchase Agreement PREPA"
+   },
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 15,
+    "match": "4.9",
+    "context": "s, which are sales to utility customers who use AES Ohio to source their electricity through a competitive bid process, were 4,676 GWh in 2022. AES Ohio owns a 4.9% equity ownership in OVEC, an electric generating company. OVEC has two plants in Cheshire, Ohio and Madison, Indiana with a combined generation capacity of ap"
+   }
+  ]
+ },
+ "chart_10": {
+  "answer": "$3,600 million, 16% of total debt",
+  "question": "As of December 31, 2022, how much recourse debt did AES have, and what share of its total debt was it?",
+  "hits": [
+   {
+    "doc": "AES_2022_10K.pdf",
+    "page": 84,
+    "match": "3,650",
+    "context": "38,363 $ 32,963 $ 34,603 $ 33,648 $ 32,521 Non-recourse debt (noncurrent) 17,846 13,603 15,005 14,914 13,986 Recourse debt (noncurrent) 3,894 3,729 3,446 3,391 3,650 Redeemable stock of subsidiaries 1,321 1,257 872 888 879 Accumulated deficit (1,635) (1,089) (680) (692) (1,005) The AES Corporation stockholders' equity 2,437"
+   }
+  ]
+ },
+ "chart_11": {
+  "answer": "$5.7 billion",
+  "question": "According to Johnson & Johnson's Q4 2022 earnings presentation, what were J&J's adjusted earnings in Q4 2021 (in $ billions)?",
+  "hits": [
+   {
+    "doc": "AMERICANEXPRESS_2022_10K.pdf",
+    "page": 96,
+    "match": "5,718",
+    "context": ",007 8,041 Business development 4,943 3,762 3,051 Card Member services 2,959 1,993 1,230 Marketing 5,458 5,291 3,696 Salaries and employee benefits 7,252 6,240 5,718 Other, net 6,481 4,817 5,325 Total expenses 41,095 33,110 27,061 Pretax income 9,585 10,689 4,296 Income tax provision 2,071 2,629 1,161 Net income $ 7,514 $ 8"
+   },
+   {
+    "doc": "BOEING_2022_10K.pdf",
+    "page": 140,
+    "match": "5.7",
+    "context": "erral Vesting 20 5.3 Restoration Vesting 20 5.4 Executive Benefit Vesting 20 5.5 Executive SSP+ Company Contribution Forfeiture Rules 20 5.6 DC SERP Vesting 21 5.7 DC SERP Forfeiture Rules 24 Article VI Distributions 26 6.1 Form and Timing of Distribution 26 6.2 Death Benefits 30 6.3 Rehires and Authorized Periods of Abse"
+   }
+  ]
+ },
+ "chart_12": {
+  "answer": "$27.0 billion",
+  "question": "According to Johnson & Johnson's Q4 2022 earnings presentation, what were J&J's full-year 2022 adjusted earnings (in $ billions)?",
+  "hits": [
+   {
+    "doc": "MGMRESORTS_2022Q4_EARNINGS.pdf",
+    "page": 13,
+    "match": "26,494",
+    "context": "7 Unconsolidated affiliates(1) (43,029) (49,698) (222,079) (131,590) Management and other operations (3,037) 2,087 (11,934) 15,766 Stock compensation (25,159) (26,494) (71,297) (63,984) Corporate(2) (113,058) (117,491) (431,238) (380,501) $ 957,307 $ 3,497,254 (1) Represents the Company's share of operating income (loss) exc"
+   },
+   {
+    "doc": "MGMRESORTS_2022Q4_EARNINGS.pdf",
+    "page": 14,
+    "match": "27,482",
+    "context": "ber 31, 2022 December 31, 2021 Las Vegas Strip Resorts net revenues $ 2,297,282 $ 1,806,686 $ 8,398,372 $ 4,737,185 Hold adjustment(1) (2,984) (9,854) (6,122) (27,482) Table Games Hold Adjusted Las Vegas Strip Resorts Net Revenues $ 2,294,298 $ 1,796,832 $ 8,392,250 $ 4,709,703 Las Vegas Strip Resorts Adjusted Property EBITD"
+   },
+   {
+    "doc": "MGMRESORTS_2022Q4_EARNINGS.pdf",
+    "page": 15,
+    "match": "27,631",
+    "context": "2,537) (559,858) (419,063) Las Vegas Strip Resorts same-store net revenues 1,841,791 1,654,149 5,612,019 3,951,243 Hold adjustment(3) (7,592) (8,861) (45,183) (27,631) Table Games Hold Adjusted Las Vegas Strip Resorts Same-Store Net Revenues $ 1,834,199 $ 1,645,288 $ 5,566,836 $ 3,923,612 Las Vegas Strip Resorts Adjusted Pro"
+   }
+  ]
+ },
+ "chart_13": {
+  "answer": "$370 million",
+  "question": "What were Johnson & Johnson's worldwide Oral Care sales in Q4 2022 (in $ millions)?",
+  "hits": []
+ },
+ "chart_14": {
+  "answer": "Immunology, $4,118 million",
+  "question": "Which Johnson & Johnson Pharmaceutical therapeutic area had the largest worldwide sales in Q4 2022, and what were those sales (in $ millions)?",
+  "hits": []
+ },
+ "chart_15": {
+  "answer": "$1,145 million",
+  "question": "What were Johnson & Johnson MedTech's worldwide Vision sales in Q4 2022 (in $ millions)?",
+  "hits": []
+ },
+ "chart_16": {
+  "answer": "$1.7 billion",
+  "question": "What was Johnson & Johnson's MedTech segment adjusted income before tax in Q4 2022 (in $ billions)?",
+  "hits": [
+   {
+    "doc": "JOHNSON_JOHNSON_2022_10K.pdf",
+    "page": 22,
+    "match": "1,733",
+    "context": "rld are as follows: Geographic Area Number of Facilities Square Feet (in thousands) United States 28 4,169 Europe 27 6,016 Western Hemisphere, excluding U.S. 9 1,733 Africa, Asia and Pacific 25 3,030 Worldwide Total 89 14,948 In addition to the manufacturing facilities discussed above, the Company maintains numerous office "
+   }
+  ]
+ }
+}

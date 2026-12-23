@@ -1,0 +1,40 @@
+{
+  "note": "Hand overrides of judge labels, applied by eval/score_answers.py. Metrics use 'label'; the judge-vs-numeric check still uses the judge's own label. C1's and D's 0.03x answers on fb_01911 stay WRONG.",
+  "overrides": [
+    {
+      "method": "A",
+      "id": "fb_01911",
+      "label": "CORRECT",
+      "judge_label": "WRONG",
+      "reason": "Same answer as the other four: Adjusted EBIT (not reported) derived as Adjusted EBITDAR less D&A and rent is negative, about -3.25x, so interest is not covered. The gold says the ratio is zero because Adjusted EBIT is negative; zero is the gold's convention for a negative ratio, and the substance matches. Decided in run 4 (REPORT_STEP3.md decision 1)."
+    },
+    {
+      "method": "B",
+      "id": "fb_01911",
+      "label": "CORRECT",
+      "judge_label": "CORRECT",
+      "reason": "Same answer as the other four: Adjusted EBIT (not reported) derived as Adjusted EBITDAR less D&A and rent is negative, about -3.25x, so interest is not covered. The gold says the ratio is zero because Adjusted EBIT is negative; zero is the gold's convention for a negative ratio, and the substance matches. Decided in run 4 (REPORT_STEP3.md decision 1)."
+    },
+    {
+      "method": "C2",
+      "id": "fb_01911",
+      "label": "CORRECT",
+      "judge_label": "CORRECT",
+      "reason": "Same answer as the other four: Adjusted EBIT (not reported) derived as Adjusted EBITDAR less D&A and rent is negative, about -3.25x, so interest is not covered. The gold says the ratio is zero because Adjusted EBIT is negative; zero is the gold's convention for a negative ratio, and the substance matches. Decided in run 4 (REPORT_STEP3.md decision 1)."
+    },
+    {
+      "method": "E",
+      "id": "fb_01911",
+      "label": "CORRECT",
+      "judge_label": "WRONG",
+      "reason": "Same answer as the other four: Adjusted EBIT (not reported) derived as Adjusted EBITDAR less D&A and rent is negative, about -3.25x, so interest is not covered. The gold says the ratio is zero because Adjusted EBIT is negative; zero is the gold's convention for a negative ratio, and the substance matches. Decided in run 4 (REPORT_STEP3.md decision 1)."
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_01911",
+      "label": "CORRECT",
+      "judge_label": "CORRECT",
+      "reason": "Same answer as the other four: Adjusted EBIT (not reported) derived as Adjusted EBITDAR less D&A and rent is negative, about -3.25x, so interest is not covered. The gold says the ratio is zero because Adjusted EBIT is negative; zero is the gold's convention for a negative ratio, and the substance matches. Decided in run 4 (REPORT_STEP3.md decision 1)."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Secrets (API keys)
+.env
+
+# Python / environments
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Scratch work (smoke tests, downloads, thumbnails)
+scratch/
+
+# Source documents (FinanceBench PDFs and IR decks; fetch, don't commit)
+data/pdfs/
+
+# Indexes and embeddings
+*_index/
+index/
+indexes/
+embeddings/
+*.faiss
+*.index
+*.npz
+*.npy
+
+# Model weights and caches
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+.cache/
+
+# Large binaries / archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.parquet
+*.arrow
+*.mp4
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

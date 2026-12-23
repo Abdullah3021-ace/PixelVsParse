@@ -1,0 +1,40 @@
+{
+  "top": 5,
+  "methods": {
+    "A": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    },
+    "B": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    },
+    "C1": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    },
+    "C2": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    },
+    "D": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    },
+    "E": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    },
+    "ORACLE": {
+      "answered": 60,
+      "expected": 60,
+      "complete": true
+    }
+  }
+}

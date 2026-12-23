@@ -1,0 +1,12 @@
+# C1: PixelRAG as shipped (base Qwen3-VL-Embedding-2B, no adapter).
+# Run from the project root:
+#   pixelrag index build -c methods/pixelrag/pixelrag_c1.yaml
+source:
+  type: local
+  path: data/pdfs
+
+embed:
+  model: Qwen/Qwen3-VL-Embedding-2B
+  device: auto
+
+output: indexes/pixelrag/c1

@@ -1,0 +1,1338 @@
+[
+  {
+    "financebench_id": "financebench_id_01319",
+    "evidence_index": 0,
+    "doc": "AES_2022_10K",
+    "stated_page_num": 131,
+    "best_offset": 1,
+    "best_physical_page_1idx": 132,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.041,
+        "full_page": 0.029
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00540",
+    "evidence_index": 0,
+    "doc": "AES_2022_10K",
+    "stated_page_num": 129,
+    "best_offset": 1,
+    "best_physical_page_1idx": 130,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00540",
+    "evidence_index": 1,
+    "doc": "AES_2022_10K",
+    "stated_page_num": 131,
+    "best_offset": 1,
+    "best_physical_page_1idx": 132,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.091,
+        "full_page": 0.029
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_10420",
+    "evidence_index": 0,
+    "doc": "AES_2022_10K",
+    "stated_page_num": 129,
+    "best_offset": 1,
+    "best_physical_page_1idx": 130,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_10420",
+    "evidence_index": 1,
+    "doc": "AES_2022_10K",
+    "stated_page_num": 131,
+    "best_offset": 1,
+    "best_physical_page_1idx": 132,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.029,
+        "full_page": 0.029
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00799",
+    "evidence_index": 0,
+    "doc": "AMCOR_2023_10K",
+    "stated_page_num": 51,
+    "best_offset": 1,
+    "best_physical_page_1idx": 52,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 0.997,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01079",
+    "evidence_index": 0,
+    "doc": "AMCOR_2023_10K",
+    "stated_page_num": 63,
+    "best_offset": 1,
+    "best_physical_page_1idx": 64,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.015
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.987
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01148",
+    "evidence_index": 0,
+    "doc": "AMCOR_2023_10K",
+    "stated_page_num": 4,
+    "best_offset": 1,
+    "best_physical_page_1idx": 5,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.985
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.002
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00684",
+    "evidence_index": 0,
+    "doc": "AMCOR_2023_10K",
+    "stated_page_num": 49,
+    "best_offset": 1,
+    "best_physical_page_1idx": 50,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.073,
+        "full_page": 0.026
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00222",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 55,
+    "best_offset": 1,
+    "best_physical_page_1idx": 56,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.004
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.004
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00995",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 3,
+    "best_offset": 1,
+    "best_physical_page_1idx": 4,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.005
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.871
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01198",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 42,
+    "best_offset": 1,
+    "best_physical_page_1idx": 43,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.974
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00917",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 42,
+    "best_offset": 1,
+    "best_physical_page_1idx": 43,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.974
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01279",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 57,
+    "best_offset": 1,
+    "best_physical_page_1idx": 58,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.003
+      },
+      "0": {
+        "evidence_text": 0.03,
+        "full_page": 0.038
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.041,
+        "full_page": 0.049
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00563",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 47,
+    "best_offset": 1,
+    "best_physical_page_1idx": 48,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.015,
+        "full_page": 0.058
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00757",
+    "evidence_index": 0,
+    "doc": "AMD_2022_10K",
+    "stated_page_num": 11,
+    "best_offset": 1,
+    "best_physical_page_1idx": 12,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00476",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 0,
+    "best_offset": 1,
+    "best_physical_page_1idx": 1,
+    "scores_by_offset": {
+      "1": {
+        "evidence_text": 0.98,
+        "full_page": 0.963
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01028",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 154,
+    "best_offset": 1,
+    "best_physical_page_1idx": 155,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.008
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.969
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00723",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 95,
+    "best_offset": 1,
+    "best_physical_page_1idx": 96,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.007
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.003,
+        "full_page": 0.003
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00720",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 95,
+    "best_offset": 1,
+    "best_physical_page_1idx": 96,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.007
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.003,
+        "full_page": 0.003
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01351",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 43,
+    "best_offset": 1,
+    "best_physical_page_1idx": 44,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01964",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 97,
+    "best_offset": 1,
+    "best_physical_page_1idx": 98,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01981",
+    "evidence_index": 0,
+    "doc": "AMERICANEXPRESS_2022_10K",
+    "stated_page_num": 44,
+    "best_offset": 1,
+    "best_physical_page_1idx": 45,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00685",
+    "evidence_index": 0,
+    "doc": "BESTBUY_2023_10K",
+    "stated_page_num": 39,
+    "best_offset": 1,
+    "best_physical_page_1idx": 40,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.051,
+        "full_page": 0.037
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01077",
+    "evidence_index": 0,
+    "doc": "BESTBUY_2023_10K",
+    "stated_page_num": 50,
+    "best_offset": 1,
+    "best_physical_page_1idx": 51,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.003
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.006
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.988
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01275",
+    "evidence_index": 0,
+    "doc": "BESTBUY_2023_10K",
+    "stated_page_num": 41,
+    "best_offset": 1,
+    "best_physical_page_1idx": 42,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.022,
+        "full_page": 0.02
+      },
+      "0": {
+        "evidence_text": 0.029,
+        "full_page": 0.027
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00517",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 61,
+    "best_offset": 1,
+    "best_physical_page_1idx": 62,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.004
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.061,
+        "full_page": 0.031
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01091",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 112,
+    "best_offset": 1,
+    "best_physical_page_1idx": 113,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.961
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00678",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 54,
+    "best_offset": 1,
+    "best_physical_page_1idx": 55,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.012,
+        "full_page": 0.04
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01290",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 7,
+    "best_offset": 1,
+    "best_physical_page_1idx": 8,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01290",
+    "evidence_index": 1,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 9,
+    "best_offset": 1,
+    "best_physical_page_1idx": 10,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.975
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.015
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01290",
+    "evidence_index": 2,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 13,
+    "best_offset": 1,
+    "best_physical_page_1idx": 14,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.007
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00464",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 7,
+    "best_offset": 1,
+    "best_physical_page_1idx": 8,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00494",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 8,
+    "best_offset": 1,
+    "best_physical_page_1idx": 9,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.977
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00585",
+    "evidence_index": 0,
+    "doc": "BOEING_2022_10K",
+    "stated_page_num": 54,
+    "best_offset": 1,
+    "best_physical_page_1idx": 55,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.006,
+        "full_page": 0.04
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00956",
+    "evidence_index": 0,
+    "doc": "JOHNSON_JOHNSON_2022_10K",
+    "stated_page_num": 27,
+    "best_offset": 1,
+    "best_physical_page_1idx": 28,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.068,
+        "full_page": 0.018
+      },
+      "1": {
+        "evidence_text": 0.922,
+        "full_page": 0.98
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00669",
+    "evidence_index": 0,
+    "doc": "JOHNSON_JOHNSON_2022_10K",
+    "stated_page_num": 33,
+    "best_offset": 1,
+    "best_physical_page_1idx": 34,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.014,
+        "full_page": 0.014
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00711",
+    "evidence_index": 0,
+    "doc": "JOHNSON_JOHNSON_2022_10K",
+    "stated_page_num": 45,
+    "best_offset": 1,
+    "best_physical_page_1idx": 46,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00711",
+    "evidence_index": 1,
+    "doc": "JOHNSON_JOHNSON_2022_10K",
+    "stated_page_num": 46,
+    "best_offset": 1,
+    "best_physical_page_1idx": 47,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.005
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00382",
+    "evidence_index": 0,
+    "doc": "MGMRESORTS_2022Q4_EARNINGS",
+    "stated_page_num": 12,
+    "best_offset": 1,
+    "best_physical_page_1idx": 13,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.115,
+        "full_page": 0.051
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "1": {
+        "evidence_text": 0.99,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.188,
+        "full_page": 0.085
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01911",
+    "evidence_index": 0,
+    "doc": "MGMRESORTS_2022Q4_EARNINGS",
+    "stated_page_num": 13,
+    "best_offset": 1,
+    "best_physical_page_1idx": 14,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.046,
+        "full_page": 0.057
+      },
+      "1": {
+        "evidence_text": 0.996,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.046,
+        "full_page": 0.256
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01912",
+    "evidence_index": 0,
+    "doc": "MGMRESORTS_2022Q4_EARNINGS",
+    "stated_page_num": 2,
+    "best_offset": 1,
+    "best_physical_page_1idx": 3,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.011
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.026
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.05,
+        "full_page": 0.084
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01912",
+    "evidence_index": 1,
+    "doc": "MGMRESORTS_2022Q4_EARNINGS",
+    "stated_page_num": 3,
+    "best_offset": 1,
+    "best_physical_page_1idx": 4,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.034
+      },
+      "0": {
+        "evidence_text": 0.056,
+        "full_page": 0.108
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_01912",
+    "evidence_index": 2,
+    "doc": "MGMRESORTS_2022Q4_EARNINGS",
+    "stated_page_num": 3,
+    "best_offset": 1,
+    "best_physical_page_1idx": 4,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.034
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.108
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00601",
+    "evidence_index": 0,
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS",
+    "stated_page_num": 1,
+    "best_offset": 1,
+    "best_physical_page_1idx": 2,
+    "scores_by_offset": {
+      "0": {
+        "evidence_text": 0.059,
+        "full_page": 0.032
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.011
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00603",
+    "evidence_index": 0,
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS",
+    "stated_page_num": 2,
+    "best_offset": 1,
+    "best_physical_page_1idx": 3,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.017
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00605",
+    "evidence_index": 0,
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS",
+    "stated_page_num": 2,
+    "best_offset": 1,
+    "best_physical_page_1idx": 3,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.017
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.0
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00606",
+    "evidence_index": 0,
+    "doc": "ULTABEAUTY_2023Q4_EARNINGS",
+    "stated_page_num": 1,
+    "best_offset": 1,
+    "best_physical_page_1idx": 2,
+    "scores_by_offset": {
+      "0": {
+        "evidence_text": 0.059,
+        "full_page": 0.032
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.011
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00216",
+    "evidence_index": 0,
+    "doc": "VERIZON_2022_10K",
+    "stated_page_num": 55,
+    "best_offset": 1,
+    "best_physical_page_1idx": 56,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.027,
+        "full_page": 0.034
+      },
+      "0": {
+        "evidence_text": 0.005,
+        "full_page": 0.006
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.005,
+        "full_page": 0.006
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00215",
+    "evidence_index": 0,
+    "doc": "VERIZON_2022_10K",
+    "stated_page_num": 55,
+    "best_offset": 1,
+    "best_physical_page_1idx": 56,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.036,
+        "full_page": 0.034
+      },
+      "0": {
+        "evidence_text": 0.007,
+        "full_page": 0.006
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 1.0
+      },
+      "2": {
+        "evidence_text": 0.007,
+        "full_page": 0.006
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00215",
+    "evidence_index": 1,
+    "doc": "VERIZON_2022_10K",
+    "stated_page_num": 22,
+    "best_offset": 1,
+    "best_physical_page_1idx": 23,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.035
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.001
+      },
+      "1": {
+        "evidence_text": 1.0,
+        "full_page": 0.979
+      },
+      "2": {
+        "evidence_text": 0.127,
+        "full_page": 0.01
+      }
+    }
+  },
+  {
+    "financebench_id": "financebench_id_00566",
+    "evidence_index": 0,
+    "doc": "VERIZON_2022_10K",
+    "stated_page_num": 76,
+    "best_offset": 1,
+    "best_physical_page_1idx": 77,
+    "scores_by_offset": {
+      "-1": {
+        "evidence_text": 0.0,
+        "full_page": 0.003
+      },
+      "0": {
+        "evidence_text": 0.0,
+        "full_page": 0.002
+      },
+      "1": {
+        "evidence_text": 0.927,
+        "full_page": 0.973
+      },
+      "2": {
+        "evidence_text": 0.0,
+        "full_page": 0.047
+      }
+    }
+  }
+]

@@ -1,0 +1,1644 @@
+{
+  "methods": {
+    "A": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 40,
+        "PARTIAL": 1,
+        "WRONG": 0,
+        "NOT_FOUND": 19,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 12,
+        "PARTIAL": 1,
+        "WRONG": 0,
+        "NOT_FOUND": 6,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 20,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 5,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 8,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 8,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 37,
+      "correct_without_gold_context": [
+        {
+          "id": "fb_00723",
+          "type": "table",
+          "answer": "Operating margin is not a very useful metric for American Express, which combines payments with lending. Lending-related items such as net interest income, funding through customer deposits and debt, and credit loss provisions are central to its business, so there is no clean split between operating and financing results. Provisions can also swing profit sharply: 2022 had a $617 million reserve build, versus a $2.5 billion release in 2021. Net income and EPS are more informative, and they fell from $8.1 billion ($10.02 per share) to $7.5 billion ($9.85 per share), even though revenues net of interest expense rose 25%.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 45; AMERICANEXPRESS_2022_10K.pdf, page 72",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p1",
+            "AMERICANEXPRESS_2022_10K.pdf p157",
+            "AMERICANEXPRESS_2022_10K.pdf p72",
+            "AMERICANEXPRESS_2022_10K.pdf p89",
+            "AMERICANEXPRESS_2022_10K.pdf p45"
+          ]
+        },
+        {
+          "id": "fb_00720",
+          "type": "table",
+          "answer": "Gross margin is not a useful metric for American Express. It is a payments and lending company whose revenue table shows discount revenue, card fees, service fees, processed revenue and net interest income, with no cost of goods sold or gross profit line. A more relevant top-line measure is total revenues net of interest expense, which rose 25% ($10,482 million) to $52,862 million in FY2022, driven mainly by discount revenue (up $6,176 million, on 23% billed business growth) and net interest income (up $2,145 million). This measures revenue growth, not margin.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 47",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p1",
+            "AMERICANEXPRESS_2022_10K.pdf p136",
+            "AMERICANEXPRESS_2022_10K.pdf p92",
+            "AMERICANEXPRESS_2022_10K.pdf p47",
+            "AMERICANEXPRESS_2022_10K.pdf p157"
+          ]
+        },
+        {
+          "id": "fb_01290",
+          "type": "text",
+          "answer": "Buyers of commercial aircraft (Commercial Airplanes, $25,867 million of FY2022 revenue) and the U.S. government (long-term contracts, covering substantially all of Defense, Space & Security, $23,162 million of revenue, and certain Global Services contracts). The pages provided do not rank individual customers or give the U.S. government's share of total revenue.",
+          "source": "BOEING_2022_10K.pdf, pages 62, 63",
+          "context": [
+            "BOEING_2022_10K.pdf p62",
+            "BOEING_2022_10K.pdf p57",
+            "BOEING_2022_10K.pdf p55",
+            "BOEING_2022_10K.pdf p24",
+            "BOEING_2022_10K.pdf p63"
+          ]
+        },
+        {
+          "id": "fb_00956",
+          "type": "text",
+          "answer": "No. J&J's FY2022 sales grew only about 1.2% (from $93,775 million to $94,943 million). Net earnings fell about 14.1% (from $20,878 million to $17,941 million), and diluted EPS fell from $7.81 to $6.73. These results do not indicate a high growth company.",
+          "source": "JOHNSON_JOHNSON_2022_10K.pdf, page 47",
+          "context": [
+            "JOHNSON_JOHNSON_2022_10K.pdf p48",
+            "JOHNSON_JOHNSON_2022_10K.pdf p1",
+            "JOHNSON_JOHNSON_2022_10K.pdf p113",
+            "JOHNSON_JOHNSON_2022_10K.pdf p47",
+            "JOHNSON_JOHNSON_2022_10K.pdf p45"
+          ]
+        }
+      ],
+      "labels_when_gold_in_context": {
+        "CORRECT": 36,
+        "NOT_FOUND": 1
+      },
+      "labels_when_gold_not_in_context": {
+        "NOT_FOUND": 18,
+        "PARTIAL": 1,
+        "CORRECT": 4
+      },
+      "usd_reader": 0.8462,
+      "usd_judge": 0.1888
+    },
+    "B": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 40,
+        "PARTIAL": 2,
+        "WRONG": 1,
+        "NOT_FOUND": 17,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 11,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 8,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 22,
+        "PARTIAL": 1,
+        "WRONG": 0,
+        "NOT_FOUND": 2,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 7,
+        "PARTIAL": 1,
+        "WRONG": 1,
+        "NOT_FOUND": 7,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 41,
+      "correct_without_gold_context": [
+        {
+          "id": "fb_01319",
+          "type": "table",
+          "answer": "$0 million (no restructuring cost line appears in the FY2022 parent-company statement of operations or quarterly results; the full consolidated statement of operations is not in the provided context)",
+          "source": "AES_2022_10K.pdf, page 202; AES_2022_10K.pdf, page 215",
+          "context": [
+            "AES_2022Q4_PRESENTATION.pdf p1",
+            "AES_2022_10K.pdf p202",
+            "AES_2022_10K.pdf p215",
+            "AES_2022Q4_PRESENTATION.pdf p13",
+            "AES_2022_10K.pdf p133"
+          ]
+        },
+        {
+          "id": "fb_00723",
+          "type": "table",
+          "answer": "Operating margin is not a very useful metric for AMEX. It is a lender as well as a payments business, so interest expense ($2,763 million in 2022) is netted into revenue, and credit loss provisions can swing sharply (the CS segment went from a $420 million benefit in 2021 to a $565 million expense in 2022). Pretax margin on revenues net of interest expense is a better proxy, and it **did not improve in 2022**. It fell from about 25.2% in 2021 ($10,689 million / $42,380 million) to about 18.1% in 2022 ($9,585 million / $52,862 million), although it remained above 2020's 11.9% ($4,296 million / $36,087 million).",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 154; AMERICANEXPRESS_2022_10K.pdf, page 57",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p157",
+            "AMERICANEXPRESS_2022_10K.pdf p155",
+            "AMERICANEXPRESS_2022_10K.pdf p57",
+            "AMERICANEXPRESS_2022_10K.pdf p1",
+            "AMERICANEXPRESS_2022_10K.pdf p154"
+          ]
+        },
+        {
+          "id": "fb_00720",
+          "type": "table",
+          "answer": "Gross margin is not a useful metric for American Express. It is a financial services company whose results are presented as total revenues net of interest expense ($52,862 million in FY2022), less provisions for credit losses ($2,182 million) and expenses ($41,095 million), to arrive at pretax income ($9,585 million). The table shows no cost of goods sold or gross profit, so there is no meaningful gross margin change to explain.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 44",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p44",
+            "AMERICANEXPRESS_2022_10K.pdf p57",
+            "AMERICANEXPRESS_2022_10K.pdf p171",
+            "AMERICANEXPRESS_2022_10K.pdf p156",
+            "AMERICANEXPRESS_2022_10K.pdf p155"
+          ]
+        },
+        {
+          "id": "fb_01290",
+          "type": "text",
+          "answer": "Commercial customers and the U.S. government. In FY2022, the U.S. government accounted for 89% of Defense, Space & Security revenue ($23,162 million segment) and 33% of Global Services revenue ($17,611 million segment). Global Services also earned $9,560 million from commercial customers, and Commercial Airplanes was the largest segment at $25,867 million (its commercial customer base is inferred from the segment name).",
+          "source": "BOEING_2022_10K.pdf, page 115, 116, 24",
+          "context": [
+            "BOEING_2022_10K.pdf p116",
+            "BOEING_2022_10K.pdf p115",
+            "BOEING_2022_10K.pdf p24",
+            "BOEING_2022_10K.pdf p118",
+            "BOEING_2022_10K.pdf p62"
+          ]
+        }
+      ],
+      "labels_when_gold_in_context": {
+        "CORRECT": 36,
+        "PARTIAL": 1,
+        "NOT_FOUND": 4
+      },
+      "labels_when_gold_not_in_context": {
+        "CORRECT": 4,
+        "NOT_FOUND": 13,
+        "WRONG": 1,
+        "PARTIAL": 1
+      },
+      "usd_reader": 1.2538,
+      "usd_judge": 0.1971
+    },
+    "C1": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 41,
+        "PARTIAL": 2,
+        "WRONG": 1,
+        "NOT_FOUND": 16,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 11,
+        "PARTIAL": 2,
+        "WRONG": 0,
+        "NOT_FOUND": 6,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 16,
+        "PARTIAL": 0,
+        "WRONG": 1,
+        "NOT_FOUND": 8,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 14,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 2,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 38,
+      "correct_without_gold_context": [
+        {
+          "id": "fb_00995",
+          "type": "text",
+          "answer": "As of FY22, AMD's major products and services are:\n- **Data center:** EPYC server CPUs, Instinct and Radeon PRO V GPUs, Pensando DPUs, and FPGAs, Adaptive SoCs and Alveo accelerator cards\n- **Client:** Ryzen and Athlon desktop, notebook and commercial processors (including Ryzen PRO and Threadripper), and chipsets\n- **Gaming and graphics:** Radeon and Radeon PRO graphics, and semi-custom SoCs (e.g., for PlayStation 5, Xbox Series S/X and Steam Deck)\n- **Embedded and adaptive:** embedded processors and graphics, FPGAs and Adaptive SoCs\n- **Services:** design and development (non-recurring engineering) services for semi-custom products",
+          "source": "AMD_2022_10K.pdf, page 7; AMD_2022_10K.pdf, page 8; AMD_2022_10K.pdf, page 11; AMD_2022_10K.pdf, page 26",
+          "context": [
+            "AMD_2022_10K.pdf p26",
+            "AMD_2022_10K.pdf p44",
+            "AMD_2022_10K.pdf p7",
+            "AMD_2022_10K.pdf p11",
+            "AMD_2022_10K.pdf p8"
+          ]
+        },
+        {
+          "id": "fb_00723",
+          "type": "table",
+          "answer": "Operating margin is not a very useful metric for AmEx. It is both a payments company and a lender, so interest expense and credit loss provisions are core operating items, and it reports revenues net of interest expense. Credit reserve swings can also distort year-over-year profitability: a $617 million build in 2022 versus a $2.5 billion release in 2021. Net income, earnings per share and credit metrics are more informative. On that basis, profitability relative to revenue weakened in 2022: revenues net of interest expense rose 25%, but net income fell from $8.1 billion to $7.5 billion, and EPS fell from $10.02 to $9.85.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 45",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p45",
+            "AMERICANEXPRESS_2022_10K.pdf p5",
+            "AMERICANEXPRESS_2022_10K.pdf p152",
+            "AMERICANEXPRESS_2022_10K.pdf p29",
+            "AMERICANEXPRESS_2022_10K.pdf p85"
+          ]
+        },
+        {
+          "id": "fb_00720",
+          "type": "table",
+          "answer": "Gross margin is not a useful metric for American Express. It is a payments and lending business, and the pages provided report no cost of goods sold or gross profit. Performance is instead presented as total revenues net of interest expense ($52,862 million in FY2022, up 25%), with provisions for credit losses also affecting profitability. Revenue growth was driven mainly by higher Card Member spending (discount revenue up 25%) and loan growth (net interest income up 28%). Net income still fell from $8.1 billion to $7.5 billion, reflecting credit reserve builds and Amex Ventures net investment losses, compared with reserve releases and net gains in 2021.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 45; AMERICANEXPRESS_2022_10K.pdf, page 47",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p45",
+            "AMERICANEXPRESS_2022_10K.pdf p47",
+            "AMERICANEXPRESS_2022_10K.pdf p5",
+            "AMERICANEXPRESS_2022_10K.pdf p29",
+            "AMERICANEXPRESS_2022_10K.pdf p152"
+          ]
+        },
+        {
+          "id": "fb_00464",
+          "type": "text",
+          "answer": "Yes. The filing doesn't use the word \"cyclicality\" in these pages, but it shows that commercial airplane demand is exposed to industry and economic swings. Airline financial performance influences demand for new capacity, and the COVID-19 pandemic (airline industry net losses of $138 billion in 2020), high fuel costs and inflation have created a challenging environment. Commercial Airplanes revenue was $16,162 million in 2020, $19,493 million in 2021 and $25,867 million in 2022.",
+          "source": "BOEING_2022_10K.pdf, page 22; BOEING_2022_10K.pdf, page 62",
+          "context": [
+            "BOEING_2022_10K.pdf p63",
+            "BOEING_2022_10K.pdf p22",
+            "BOEING_2022_10K.pdf p62",
+            "BOEING_2022_10K.pdf p41",
+            "BOEING_2022_10K.pdf p30"
+          ]
+        }
+      ],
+      "labels_when_gold_in_context": {
+        "CORRECT": 37,
+        "WRONG": 1
+      },
+      "labels_when_gold_not_in_context": {
+        "NOT_FOUND": 16,
+        "CORRECT": 4,
+        "PARTIAL": 2
+      },
+      "usd_reader": 3.024,
+      "usd_judge": 0.1866
+    },
+    "C2": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 48,
+        "PARTIAL": 1,
+        "WRONG": 0,
+        "NOT_FOUND": 11,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 13,
+        "PARTIAL": 1,
+        "WRONG": 0,
+        "NOT_FOUND": 5,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 19,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 6,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 16,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 0,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 43,
+      "correct_without_gold_context": [
+        {
+          "id": "fb_00995",
+          "type": "text",
+          "answer": "As of FY22, AMD's major products and services shown in these pages are:\n- **Data Center:** EPYC server CPUs, FPGAs, Adaptive SoCs and accelerator cards, Pensando DPUs, and Instinct and other data center GPUs\n- **Client:** Ryzen and Athlon processors\n- **Gaming and graphics:** Radeon discrete GPUs, Radeon PRO professional GPUs, and semi-custom SoC products\n- **Embedded:** embedded CPUs, APUs, GPUs, FPGAs and Adaptive SoCs\n- **Services:** design and development services for semi-custom SoCs, earning non-recurring engineering fees",
+          "source": "AMD_2022_10K.pdf, page 7, 9, 26",
+          "context": [
+            "AMD_2022_10K.pdf p44",
+            "AMD_2022_10K.pdf p7",
+            "AMD_2022_10K.pdf p26",
+            "AMD_2022_10K.pdf p54",
+            "AMD_2022_10K.pdf p9"
+          ]
+        },
+        {
+          "id": "fb_00723",
+          "type": "table",
+          "answer": "Operating margin is not a useful metric for AMEX. It is a card issuer and lender, so interest income and interest expense ($12,658 million and $2,763 million in 2022) are part of its core operations, and it reports \"total revenues net of interest expense.\" Credit loss provisions are also a major driver of results and can swing sharply, from a $2.5 billion reserve release in 2021 to a $617 million reserve build in 2022. A conventional operating margin, as used for industrial or retail companies, is therefore not very meaningful.\n\nAs a rough profitability proxy, net income divided by total revenues net of interest expense fell from about 19.1% in 2021 ($8.1 billion / $42,380 million) to about 14.2% in 2022 ($7.5 billion / $52,862 million). This is a net margin, not an operating margin. Revenue grew 25%, but net income declined, reflecting credit reserve builds and net losses on Amex Ventures investments, compared with reserve releases and net gains in 2021.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 45; AMERICANEXPRESS_2022_10K.pdf, page 47",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p5",
+            "AMERICANEXPRESS_2022_10K.pdf p45",
+            "AMERICANEXPRESS_2022_10K.pdf p125",
+            "AMERICANEXPRESS_2022_10K.pdf p47",
+            "AMERICANEXPRESS_2022_10K.pdf p152"
+          ]
+        },
+        {
+          "id": "fb_00720",
+          "type": "table",
+          "answer": "Gross margin is not a useful metric for American Express. It is a payments, card-issuing and lending business, and its results are presented as revenues net of interest expense, with no cost of goods sold or gross profit line shown. More relevant measures include total revenues net of interest expense (up 25% to $52,862 million in FY2022), provisions for credit losses and net income ($7.5 billion vs. $8.1 billion in FY2021).",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 45, 47",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p45",
+            "AMERICANEXPRESS_2022_10K.pdf p5",
+            "AMERICANEXPRESS_2022_10K.pdf p47",
+            "AMERICANEXPRESS_2022_10K.pdf p125",
+            "AMERICANEXPRESS_2022_10K.pdf p248"
+          ]
+        },
+        {
+          "id": "fb_01290",
+          "type": "text",
+          "answer": "The pages provided point to two main groups: the U.S. government (89% of Boeing Defense, Space & Security (BDS) revenue in FY2022, including foreign military sales) and commercial aircraft customers, apparently airlines (Boeing Commercial Airplanes (BCA) segment revenue of $25,867 million). These pages do not explicitly rank Boeing's customers company-wide.",
+          "source": "BOEING_2022_10K.pdf, page 115; BOEING_2022_10K.pdf, page 41",
+          "context": [
+            "BOEING_2022_10K.pdf p57",
+            "BOEING_2022_10K.pdf p41",
+            "BOEING_2022_10K.pdf p83",
+            "BOEING_2022_10K.pdf p55",
+            "BOEING_2022_10K.pdf p115"
+          ]
+        },
+        {
+          "id": "fb_00464",
+          "type": "text",
+          "answer": "Yes. Boeing's commercial business is exposed to swings in the airline industry, although these pages don't use the term \"cyclicality\". Airline financial performance influences demand for new aircraft: industry net losses were $138 billion in 2020 and $42 billion in 2021, and fuel costs, inflation and COVID-19 effects remain challenges.",
+          "source": "BOEING_2022_10K.pdf, page 22",
+          "context": [
+            "BOEING_2022_10K.pdf p22",
+            "BOEING_2022_10K.pdf p63",
+            "BOEING_2022_10K.pdf p41",
+            "BOEING_2022_10K.pdf p62",
+            "BOEING_2022_10K.pdf p3"
+          ]
+        }
+      ],
+      "labels_when_gold_in_context": {
+        "CORRECT": 43
+      },
+      "labels_when_gold_not_in_context": {
+        "NOT_FOUND": 11,
+        "CORRECT": 5,
+        "PARTIAL": 1
+      },
+      "usd_reader": 3.0276,
+      "usd_judge": 0.1903
+    },
+    "D": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 43,
+        "PARTIAL": 1,
+        "WRONG": 1,
+        "NOT_FOUND": 15,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 13,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 6,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 14,
+        "PARTIAL": 1,
+        "WRONG": 1,
+        "NOT_FOUND": 9,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 16,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 0,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 41,
+      "correct_without_gold_context": [
+        {
+          "id": "fb_00723",
+          "type": "table",
+          "answer": "Operating margin is not a useful metric for American Express. It is a Federal Reserve-regulated bank holding company with a U.S. bank subsidiary and credit loss exposure, so the usual split between operating and financing activities doesn't fit well. Return on equity and capital ratios are more informative. At December 31, 2022, its CET1 ratio was 10.3% (10.5% in 2021), within its 10–11% target range. These pages don't give enough data to assess an operating margin trend, although operating expenses rose 24% year over year.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 46, page 92, page 150, page 236",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p46",
+            "AMERICANEXPRESS_2022_10K.pdf p150",
+            "AMERICANEXPRESS_2022_10K.pdf p92",
+            "AMERICANEXPRESS_2022_10K.pdf p65",
+            "AMERICANEXPRESS_2022_10K.pdf p236"
+          ]
+        },
+        {
+          "id": "fb_00720",
+          "type": "table",
+          "answer": "Gross margin is not a useful metric for American Express, so no gross margin driver applies. It is a payments and card lending business rather than a seller of goods with a conventional cost of goods sold. Its revenue depends on card spending (discount revenue), loan balances (interest) and fees. Its key costs include rewards, Card Member services, marketing and operating expenses. Profitability is therefore better assessed through measures such as revenue growth, expense control, net interest income, credit losses and net income. The provided pages do not quantify what drove FY2022 changes in these measures.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 29; AMERICANEXPRESS_2022_10K.pdf, page 85",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p1",
+            "AMERICANEXPRESS_2022_10K.pdf p41",
+            "AMERICANEXPRESS_2022_10K.pdf p92",
+            "AMERICANEXPRESS_2022_10K.pdf p85",
+            "AMERICANEXPRESS_2022_10K.pdf p29"
+          ]
+        },
+        {
+          "id": "fb_01964",
+          "type": "table",
+          "answer": "Customer deposits, $110.2 billion as of December 31, 2022. The balance sheet itself is not provided, so this is inferred: deposits exceed half of the $218.6 billion average total assets used for the Tier 1 leverage ratio, which indicates no other liability could be larger.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 68; AMERICANEXPRESS_2022_10K.pdf, page 65",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p92",
+            "AMERICANEXPRESS_2022_10K.pdf p152",
+            "AMERICANEXPRESS_2022_10K.pdf p65",
+            "AMERICANEXPRESS_2022_10K.pdf p68",
+            "AMERICANEXPRESS_2022_10K.pdf p9"
+          ]
+        }
+      ],
+      "labels_when_gold_in_context": {
+        "CORRECT": 40,
+        "WRONG": 1
+      },
+      "labels_when_gold_not_in_context": {
+        "NOT_FOUND": 15,
+        "PARTIAL": 1,
+        "CORRECT": 3
+      },
+      "usd_reader": 3.0134,
+      "usd_judge": 0.1892
+    },
+    "E": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 46,
+        "PARTIAL": 2,
+        "WRONG": 0,
+        "NOT_FOUND": 12,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 11,
+        "PARTIAL": 2,
+        "WRONG": 0,
+        "NOT_FOUND": 6,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 21,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 4,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 14,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 2,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 43,
+      "correct_without_gold_context": [
+        {
+          "id": "fb_01319",
+          "type": "table",
+          "answer": "$0 million (no restructuring cost line appears in the parent-company Statements of Operations for FY2022; the consolidated income statement is not in the provided context)",
+          "source": "AES_2022_10K.pdf, page 215",
+          "context": [
+            "AES_2022_10K.pdf p216",
+            "AES_2022_10K.pdf p215",
+            "AES_2022Q4_PRESENTATION.pdf p45",
+            "AES_2022Q4_PRESENTATION.pdf p13",
+            "AES_2022_10K.pdf p97"
+          ]
+        },
+        {
+          "id": "fb_00723",
+          "type": "table",
+          "answer": "Operating margin is not a useful metric for AMEX. It is a lender as well as a payments company, so interest expense is a core business cost (revenue is reported net of it), and credit loss provisions can swing profit sharply from year to year (a $2,182 million charge in 2022 vs. a $1,419 million benefit in 2021). Pretax margin is a more informative proxy, and it declined from about 25.2% in 2021 ($10,689M / $42,380M) to 18.1% in 2022 ($9,585M / $52,862M), despite 25% revenue growth.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 155; AMERICANEXPRESS_2022_10K.pdf, page 45; AMERICANEXPRESS_2022_10K.pdf, page 99",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p155",
+            "AMERICANEXPRESS_2022_10K.pdf p45",
+            "AMERICANEXPRESS_2022_10K.pdf p99",
+            "AMERICANEXPRESS_2022_10K.pdf p1",
+            "AMERICANEXPRESS_2022_10K.pdf p171"
+          ]
+        },
+        {
+          "id": "fb_00720",
+          "type": "table",
+          "answer": "Gross margin is not a useful metric for American Express. Its reported results show no cost of goods sold or gross profit. Revenue comes from discount revenue, card fees, service and processed revenue, and interest income, while costs are mainly card member rewards and services, business development, marketing, salaries, interest expense and credit loss provisions. Better measures are total revenues net of interest expense, which rose 25% to $52,862 million in FY2022, and total expenses, which rose 24% to $41,095 million.",
+          "source": "AMERICANEXPRESS_2022_10K.pdf, page 47; AMERICANEXPRESS_2022_10K.pdf, page 49",
+          "context": [
+            "AMERICANEXPRESS_2022_10K.pdf p171",
+            "AMERICANEXPRESS_2022_10K.pdf p47",
+            "AMERICANEXPRESS_2022_10K.pdf p72",
+            "AMERICANEXPRESS_2022_10K.pdf p49",
+            "AMERICANEXPRESS_2022_10K.pdf p60"
+          ]
+        },
+        {
+          "id": "fb_00464",
+          "type": "text",
+          "answer": "Yes, at least on the commercial side, though these pages don't use the term \"cyclicality.\" Demand for new aircraft depends on airline financial performance, and Boeing expects a challenging near- to medium-term environment due to airlines' higher fuel and other costs and high inflation. Commercial Airplanes revenue was $16,162 million in 2020, $19,493 million in 2021 and $25,867 million in 2022, during the COVID-19 disruption and recovery.",
+          "source": "BOEING_2022_10K.pdf, page 22; BOEING_2022_10K.pdf, page 62",
+          "context": [
+            "BOEING_2022_10K.pdf p63",
+            "BOEING_2022_10K.pdf p22",
+            "BOEING_2022_10K.pdf p3",
+            "BOEING_2022_10K.pdf p62",
+            "BOEING_2022_10K.pdf p41"
+          ]
+        }
+      ],
+      "labels_when_gold_in_context": {
+        "CORRECT": 42,
+        "NOT_FOUND": 1
+      },
+      "labels_when_gold_not_in_context": {
+        "CORRECT": 4,
+        "NOT_FOUND": 11,
+        "PARTIAL": 2
+      },
+      "usd_reader": 3.6049,
+      "usd_judge": 0.1873
+    },
+    "ORACLE": {
+      "answered": 60,
+      "judged": 60,
+      "complete": true,
+      "all": {
+        "n": 60,
+        "CORRECT": 59,
+        "PARTIAL": 0,
+        "WRONG": 1,
+        "NOT_FOUND": 0,
+        "UNPARSED": 0
+      },
+      "text": {
+        "n": 19,
+        "CORRECT": 19,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 0,
+        "UNPARSED": 0
+      },
+      "table": {
+        "n": 25,
+        "CORRECT": 24,
+        "PARTIAL": 0,
+        "WRONG": 1,
+        "NOT_FOUND": 0,
+        "UNPARSED": 0
+      },
+      "chart": {
+        "n": 16,
+        "CORRECT": 16,
+        "PARTIAL": 0,
+        "WRONG": 0,
+        "NOT_FOUND": 0,
+        "UNPARSED": 0
+      },
+      "context_has_gold": 60,
+      "correct_without_gold_context": [],
+      "labels_when_gold_in_context": {
+        "CORRECT": 59,
+        "WRONG": 1
+      },
+      "labels_when_gold_not_in_context": {},
+      "usd_reader": 0.9907,
+      "usd_judge": 0.1887
+    }
+  },
+  "numeric": {
+    "A": {
+      "n": 60,
+      "no answer": 18,
+      "match": 21,
+      "some": 3,
+      "none": 7,
+      "n/a": 11
+    },
+    "B": {
+      "n": 60,
+      "match": 22,
+      "no answer": 17,
+      "none": 6,
+      "n/a": 12,
+      "some": 3
+    },
+    "C1": {
+      "n": 60,
+      "no answer": 15,
+      "some": 5,
+      "none": 4,
+      "n/a": 14,
+      "match": 22
+    },
+    "C2": {
+      "n": 60,
+      "no answer": 10,
+      "some": 4,
+      "none": 4,
+      "n/a": 14,
+      "match": 28
+    },
+    "D": {
+      "n": 60,
+      "no answer": 14,
+      "n/a": 12,
+      "match": 26,
+      "some": 4,
+      "none": 4
+    },
+    "E": {
+      "n": 60,
+      "match": 26,
+      "no answer": 12,
+      "some": 5,
+      "n/a": 13,
+      "none": 4
+    },
+    "ORACLE": {
+      "n": 60,
+      "match": 34,
+      "none": 7,
+      "some": 4,
+      "n/a": 15
+    }
+  },
+  "disagreements": [
+    {
+      "method": "A",
+      "id": "fb_01079",
+      "type": "text",
+      "label": "NOT_FOUND",
+      "numeric": "none",
+      "gold": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "answer": "Business acquisitions cash outflow was $121 million in FY2023, with none reported in FY2022 or FY2021. The provided pages do not name the acquired businesses, so the specific major acquisitions cannot be identified.",
+      "gold_numbers": [
+        "-100%",
+        "- 100%"
+      ],
+      "answer_numbers": [
+        "$121 million"
+      ]
+    },
+    {
+      "method": "A",
+      "id": "fb_00684",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "answer": "No. Amcor's gross margin, a useful metric for this packaging manufacturer, declined from 21.2% in FY2021 to 19.4% in FY2022 and 18.5% in FY2023. Gross profit also fell by $95 million in FY2023 despite slightly higher net sales. The pass-through of $776 million in raw material costs raised FY2023 sales, which should be considered when comparing margin percentages.",
+      "gold_numbers": [
+        "0.8%"
+      ],
+      "answer_numbers": [
+        "21.2%",
+        "19.4%",
+        "18.5%",
+        "$95 million",
+        "$776 million"
+      ]
+    },
+    {
+      "method": "A",
+      "id": "fb_00757",
+      "type": "text",
+      "label": "PARTIAL",
+      "numeric": "none",
+      "gold": "Yes, one customer accounted for 16% of consolidated net revenue",
+      "answer": "Yes, at least qualitatively: the FY22 10-K indicates that a small number of customers account for a substantial part of AMD's revenue and are expected to continue to do so. The provided pages give no customer-specific names or percentages.",
+      "gold_numbers": [
+        "16%"
+      ],
+      "answer_numbers": [
+        "10"
+      ]
+    },
+    {
+      "method": "A",
+      "id": "fb_01290",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "answer": "Buyers of commercial aircraft (Commercial Airplanes, $25,867 million of FY2022 revenue) and the U.S. government (long-term contracts, covering substantially all of Defense, Space & Security, $23,162 million of revenue, and certain Global Services contracts). The pages provided do not rank individual customers or give the U.S. government's share of total revenue.",
+      "gold_numbers": [
+        "40%"
+      ],
+      "answer_numbers": [
+        "$25,867 million",
+        "$23,162 million"
+      ]
+    },
+    {
+      "method": "A",
+      "id": "fb_00956",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "No, JnJ's FY2022 financials are not of a high growth company as sales grew by 1.3% in FY2022.",
+      "answer": "No. J&J's FY2022 sales grew only about 1.2% (from $93,775 million to $94,943 million). Net earnings fell about 14.1% (from $20,878 million to $17,941 million), and diluted EPS fell from $7.81 to $6.73. These results do not indicate a high growth company.",
+      "gold_numbers": [
+        "1.3%"
+      ],
+      "answer_numbers": [
+        "1.2%",
+        "$93,775 million",
+        "$94,943 million",
+        "14.1%",
+        "$20,878 million",
+        "$17,941 million",
+        "$7.81",
+        "$6.73"
+      ]
+    },
+    {
+      "method": "A",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts had the highest contribution, with FY2022 Adjusted Property EBITDAR of $3,142 million (about $3.1 billion), ahead of Regional Operations at $1,295 million and MGM China at a loss of $203 million.",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3,142 million",
+        "$3.1 billion",
+        "$1,295 million",
+        "$203 million"
+      ]
+    },
+    {
+      "method": "A",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes, Verizon appears capital intensive in FY 2022. Capital expenditures were $23,087 million, about 16.9% of $136,835 million in operating revenues and about 62% of $37,141 million in operating cash flow. The company also says its strategy requires significant capital investment and calls 2022 a peak year, driven by C-Band deployment, so that year's intensity may be higher than usual.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23,087 million",
+        "16.9%",
+        "$136,835 million",
+        "62%",
+        "$37,141 million"
+      ]
+    },
+    {
+      "method": "B",
+      "id": "fb_00799",
+      "type": "table",
+      "label": "PARTIAL",
+      "numeric": "none",
+      "gold": "The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump)",
+      "answer": "Improved, from about 0.53x in FY2022 to 0.57x in FY2023, calculated as (cash + trade receivables) ÷ current liabilities: $2,710M ÷ $5,103M versus $2,564M ÷ $4,476M. It is a relevant liquidity measure for a manufacturer with significant inventories like Amcor, and a ratio below 1.0x means these quick assets alone did not cover current liabilities.",
+      "gold_numbers": [
+        "0.67 times",
+        "0.69 times",
+        "3.4%"
+      ],
+      "answer_numbers": [
+        "0.53x",
+        "0.57x",
+        "$2,710M",
+        "$5,103M",
+        "$2,564M",
+        "$4,476M",
+        "1.0x"
+      ]
+    },
+    {
+      "method": "B",
+      "id": "fb_00684",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "answer": "No. Amcor's gross margin declined from 21.2% in FY2021 (calculated as $2,732M / $12,861M) to 19.4% in FY2022 and 18.5% in FY2023. Gross profit also fell from $2,820M to $2,725M in FY2023, while net sales rose from $14,544M to $14,694M. Gross margin is a meaningful metric here, since Amcor reports cost of sales and gross profit.",
+      "gold_numbers": [
+        "0.8%"
+      ],
+      "answer_numbers": [
+        "21.2%",
+        "$2,732M",
+        "$12,861M",
+        "19.4%",
+        "18.5%",
+        "$2,820M",
+        "$2,725M",
+        "$14,544M",
+        "$14,694M"
+      ]
+    },
+    {
+      "method": "B",
+      "id": "fb_01290",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "answer": "Commercial customers and the U.S. government. In FY2022, the U.S. government accounted for 89% of Defense, Space & Security revenue ($23,162 million segment) and 33% of Global Services revenue ($17,611 million segment). Global Services also earned $9,560 million from commercial customers, and Commercial Airplanes was the largest segment at $25,867 million (its commercial customer base is inferred from the segment name).",
+      "gold_numbers": [
+        "40%"
+      ],
+      "answer_numbers": [
+        "89%",
+        "($23,162 million",
+        "33%",
+        "($17,611 million",
+        "$9,560 million",
+        "$25,867 million"
+      ]
+    },
+    {
+      "method": "B",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts, with FY2022 Adjusted Property EBITDAR of $3,142,308 thousand (about $3.1 billion)",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3,142,308 thousand",
+        "$3.1 billion"
+      ]
+    },
+    {
+      "method": "B",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes, Verizon is capital intensive. FY 2022 capital expenditures were $23,087 million, about 16.9% of $136,835 million in operating revenues and 62% of $37,141 million in operating cash flow. Depreciation and amortization was $17,099 million (about 12.5% of revenues). The company says its strategy requires significant capital investments, though it also calls 2022 a peak year for that spending.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23,087 million",
+        "16.9%",
+        "$136,835 million",
+        "62%",
+        "$37,141 million",
+        "$17,099 million",
+        "12.5%"
+      ]
+    },
+    {
+      "method": "C1",
+      "id": "fb_01079",
+      "type": "text",
+      "label": "NOT_FOUND",
+      "numeric": "none",
+      "gold": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "answer": "The pages provided do not name the acquired businesses. The cash flow statement shows business acquisitions of $121 million in FY2023 and none in FY2022 or FY2021.",
+      "gold_numbers": [
+        "-100%",
+        "- 100%"
+      ],
+      "answer_numbers": [
+        "$121 million"
+      ]
+    },
+    {
+      "method": "C1",
+      "id": "fb_00684",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "answer": "No. Gross margin is a useful metric for a packaging manufacturer like Amcor, and it declined from 21.2% in FY2021 to 19.4% in FY2022 and 18.5% in FY2023. In FY2023, gross profit fell $95 million even though net sales rose $150 million, which included $776 million of raw material cost pass-through.",
+      "gold_numbers": [
+        "0.8%"
+      ],
+      "answer_numbers": [
+        "21.2%",
+        "19.4%",
+        "18.5%",
+        "$95 million",
+        "$150 million",
+        "$776 million"
+      ]
+    },
+    {
+      "method": "C1",
+      "id": "fb_00494",
+      "type": "text",
+      "label": "PARTIAL",
+      "numeric": "match",
+      "gold": "Boeing forecasts an increase in the production rates for the 737, 777X and 787 aircrafts in 2023.",
+      "answer": "The provided pages give no specific FY2023 rate targets. Boeing expects further gradual 737 production rate increases (from 31 per month in 2022) based on market demand and supply chain capacity, though no timing specific to 2023 is stated. The 777X-9 production pause continues through 2023. The pages give current rates of 3 per month for the 767 (combined with the tanker derivative) and 3 per month for the 777/777X (combined), with no forecast changes. 747 production was completed in Q4 2022. No 787 rate outlook is included.",
+      "gold_numbers": [
+        "737",
+        "787"
+      ],
+      "answer_numbers": [
+        "737",
+        "31",
+        "9",
+        "3",
+        "767",
+        "3",
+        "777",
+        "747",
+        "787"
+      ]
+    },
+    {
+      "method": "C1",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts, with Adjusted Property EBITDAR of $3,142,308 thousand (about $3.1 billion) in FY2022",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3,142,308 thousand",
+        "$3.1 billion"
+      ]
+    },
+    {
+      "method": "C1",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes. FY 2022 capital expenditures were $23,087 million, about 16.9% of operating revenues ($136,835 million) and 62% of operating cash flow ($37,141 million). The filing also says its strategy requires significant capital investments and calls 2022 a peak year of capital investment.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23,087 million",
+        "16.9%",
+        "($136,835 million",
+        "62%",
+        "($37,141 million"
+      ]
+    },
+    {
+      "method": "C2",
+      "id": "fb_01079",
+      "type": "text",
+      "label": "NOT_FOUND",
+      "numeric": "none",
+      "gold": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "answer": "The cash flow statement shows business acquisitions of $121 million in FY2023 and none in FY2022 or FY2021. The provided pages do not name the acquired businesses or say whether any were major.",
+      "gold_numbers": [
+        "-100%",
+        "- 100%"
+      ],
+      "answer_numbers": [
+        "$121 million"
+      ]
+    },
+    {
+      "method": "C2",
+      "id": "fb_01290",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "answer": "The pages provided point to two main groups: the U.S. government (89% of Boeing Defense, Space & Security (BDS) revenue in FY2022, including foreign military sales) and commercial aircraft customers, apparently airlines (Boeing Commercial Airplanes (BCA) segment revenue of $25,867 million). These pages do not explicitly rank Boeing's customers company-wide.",
+      "gold_numbers": [
+        "40%"
+      ],
+      "answer_numbers": [
+        "(89%",
+        "$25,867 million"
+      ]
+    },
+    {
+      "method": "C2",
+      "id": "fb_00494",
+      "type": "text",
+      "label": "PARTIAL",
+      "numeric": "match",
+      "gold": "Boeing forecasts an increase in the production rates for the 737, 777X and 787 aircrafts in 2023.",
+      "answer": "No specific FY2023 rate targets are given in these pages. Boeing expects further gradual 737 production rate increases (from 31 per month in 2022) based on market demand and supply chain capacity, with no year or target stated. The 777X-9 production pause continues through 2023. The 747 ended production in Q4 2022. Current rates are 3 per month for the 767 and 3 per month combined for the 777/777X, with no 2023 change stated. No 787 rate information is provided.",
+      "gold_numbers": [
+        "737",
+        "787"
+      ],
+      "answer_numbers": [
+        "737",
+        "31",
+        "9",
+        "747",
+        "3",
+        "767",
+        "3",
+        "777",
+        "787"
+      ]
+    },
+    {
+      "method": "C2",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts, with FY2022 Adjusted Property EBITDAR of $3,142,308 thousand (about $3.14 billion), compared with $1,294,630 thousand for Regional Operations and a loss of $203,136 thousand for MGM China.",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3,142,308 thousand",
+        "$3.14 billion",
+        "$1,294,630 thousand",
+        "$203,136 thousand"
+      ]
+    },
+    {
+      "method": "C2",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes, Verizon is capital intensive. FY2022 capital expenditures were $23,087 million, about 16.9% of $136,835 million in operating revenues and 62% of $37,141 million in operating cash flow. The company also says its strategy requires significant capital investments and calls 2022 a peak investment year.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23,087 million",
+        "16.9%",
+        "$136,835 million",
+        "62%",
+        "$37,141 million"
+      ]
+    },
+    {
+      "method": "D",
+      "id": "fb_01290",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "answer": "Boeing's primary customers in FY2022 were commercial airlines worldwide and the U.S. government, primarily through Department of Defense programs. Non-U.S. customers, including foreign military sales, accounted for approximately 41% of revenues.",
+      "gold_numbers": [
+        "40%"
+      ],
+      "answer_numbers": [
+        "41%"
+      ]
+    },
+    {
+      "method": "D",
+      "id": "fb_00669",
+      "type": "text",
+      "label": "NOT_FOUND",
+      "numeric": "none",
+      "gold": "For FY22, JnJ had changes in gross margin due to: One-time COVID-19 vaccine manufacturing exit related costs, Currency impacts in the Pharmaceutical segment, Commodity inflation in the MedTech and Consumer Health segments, partially offset by Supply chain benefits in the Consumer Health segment.",
+      "answer": "Gross margin is a useful metric here, since J&J sells products and reports cost of products sold. It fell from 68.2% in FY2021 to 67.3% in FY2022 (down 0.9 percentage points) because cost of products sold rose 4.1% while sales rose only 1.3%. Gross profit slipped 0.1%, from $63,920 million to $63,854 million. The provided pages do not say why costs grew faster than sales.",
+      "gold_numbers": [
+        "19"
+      ],
+      "answer_numbers": [
+        "68.2%",
+        "67.3%",
+        "0.9",
+        "4.1%",
+        "1.3%",
+        "0.1%",
+        "$63,920 million",
+        "$63,854 million"
+      ]
+    },
+    {
+      "method": "D",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts, with FY2022 Adjusted Property EBITDAR of about $3.14 billion ($3,142,308 thousand), compared with $1.3 billion for Regional Operations and a $203 million loss for MGM China.",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3.14 billion",
+        "($3,142,308 thousand",
+        "$1.3 billion",
+        "$203 million"
+      ]
+    },
+    {
+      "method": "D",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes. FY2022 capital expenditures were $23,087 million, about 16.9% of $136,835 million in operating revenues and about 62% of $37,141 million in operating cash flow. Verizon says its strategy requires significant capital investments in spectrum, networks and fiber, and calls 2022 a peak investment year.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23,087 million",
+        "16.9%",
+        "$136,835 million",
+        "62%",
+        "$37,141 million"
+      ]
+    },
+    {
+      "method": "E",
+      "id": "fb_00684",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "answer": "No. Gross margin is a useful metric for a packaging manufacturer like Amcor, and it declined from about 21.2% in FY2021 to 19.4% in FY2022 and 18.5% in FY2023. In FY2023, gross profit fell $95 million (from $2,820 million to $2,725 million) even though net sales rose $150 million, which included the pass-through of $776 million in raw material costs.",
+      "gold_numbers": [
+        "0.8%"
+      ],
+      "answer_numbers": [
+        "21.2%",
+        "19.4%",
+        "18.5%",
+        "$95 million",
+        "$2,820 million",
+        "$2,725 million",
+        "$150 million",
+        "$776 million"
+      ]
+    },
+    {
+      "method": "E",
+      "id": "fb_01290",
+      "type": "text",
+      "label": "PARTIAL",
+      "numeric": "none",
+      "gold": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "answer": "The U.S. government is the main customer identified, providing 89% of Defense, Space & Security (BDS) revenue of $23,162 million in FY2022 (including foreign military sales). Commercial Airplanes (BCA, $25,867 million segment revenue) serves customers both outside the U.S. ($13,567 million) and in the U.S. ($12,167 million), led outside the U.S. by Asia ($4,484 million) and Europe ($4,038 million). These pages do not name individual commercial customers or give a company-wide customer ranking.",
+      "gold_numbers": [
+        "40%"
+      ],
+      "answer_numbers": [
+        "89%",
+        "$23,162 million",
+        "$25,867 million",
+        "($13,567 million",
+        "($12,167 million",
+        "($4,484 million",
+        "($4,038 million"
+      ]
+    },
+    {
+      "method": "E",
+      "id": "fb_00494",
+      "type": "text",
+      "label": "PARTIAL",
+      "numeric": "match",
+      "gold": "Boeing forecasts an increase in the production rates for the 737, 777X and 787 aircrafts in 2023.",
+      "answer": "Boeing expects further gradual 737 production rate increases from 31 per month, based on market demand and supply chain capacity, but gives no specific FY2023 target. The 777X-9 production pause continues through 2023. The 747 ended production in Q4 2022. The 767 (3 per month) and combined 777/777X (3 per month) are stated only as current rates, with no 2023 change given. These pages give no 787 rate forecast.",
+      "gold_numbers": [
+        "737",
+        "787"
+      ],
+      "answer_numbers": [
+        "737",
+        "31",
+        "9",
+        "747",
+        "767",
+        "(3",
+        "777",
+        "(3",
+        "787"
+      ]
+    },
+    {
+      "method": "E",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts, with FY2022 Adjusted Property EBITDAR of $3,142,308 thousand (about $3.1 billion)",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3,142,308 thousand",
+        "$3.1 billion"
+      ]
+    },
+    {
+      "method": "E",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes. FY 2022 capital expenditures were $23,087 million, about 16.9% of $136,835 million in operating revenues and 62% of $37,141 million in operating cash flow. Verizon also says its strategy requires significant capital investments and calls 2022 a peak year, so the level may not be typical.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23,087 million",
+        "16.9%",
+        "$136,835 million",
+        "62%",
+        "$37,141 million"
+      ]
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_01079",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "answer": "FY2023: Amcor made three acquisitions, all in the Flexibles segment: a Czech Republic flexible packaging plant (August 2022, $59 million), a medical device packaging site in Shanghai, China (March 2023, $60 million) and a New Zealand maker of automated protein packaging machines (May 2023, $45 million). FY2022: the page reports no acquisitions, only a disposal of non-core assets. FY2021: not covered in the provided context.",
+      "gold_numbers": [
+        "-100%",
+        "- 100%"
+      ],
+      "answer_numbers": [
+        "$59 million",
+        "$60 million",
+        "$45 million"
+      ]
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00684",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "answer": "No. Gross margin is a relevant metric here, and it declined from 21.2% in FY2021 to 19.4% in FY2022 and 18.5% in FY2023. In FY2023, gross profit fell from $2,820 million to $2,725 million even though net sales rose from $14,544 million to $14,694 million.",
+      "gold_numbers": [
+        "0.8%"
+      ],
+      "answer_numbers": [
+        "21.2%",
+        "19.4%",
+        "18.5%",
+        "$2,820 million",
+        "$2,725 million",
+        "$14,544 million",
+        "$14,694 million"
+      ]
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00382",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Las Vegas resorts contributed ~90% of company level EBITDAR during FY2022.",
+      "answer": "Las Vegas Strip Resorts, with Adjusted Property EBITDAR of $3,142,308 thousand (about $3.14 billion) for FY2022",
+      "gold_numbers": [
+        "90%"
+      ],
+      "answer_numbers": [
+        "$3,142,308 thousand",
+        "$3.14 billion"
+      ]
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00601",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Lower marketing expenses and leverage of incentive compensation due to higher sales. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",
+      "answer": "Lower marketing expenses and leverage of incentive compensation from higher sales, partially offset by deleverage of corporate overhead (strategic investments) and of store payroll and benefits (wage investments). SG&A fell from 23.9% to 23.5% of net sales. This is for the year Ulta labels fiscal 2022, taken to be the \"FY2023\" you mean.",
+      "gold_numbers": [
+        "12",
+        "28"
+      ],
+      "answer_numbers": [
+        "23.9%",
+        "23.5%"
+      ]
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00606",
+      "type": "text",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Wages expense as a percent of net sales increased in FY2023. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",
+      "answer": "Increased. Store payroll and benefits deleveraged (rose as a percent of net sales) due to wage investments, though no specific percentage is given. This assumes \"FY2023\" means the year in the 2023 Q4 release, which the company calls fiscal 2022.",
+      "gold_numbers": [
+        "12",
+        "28"
+      ],
+      "answer_numbers": []
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00215",
+      "type": "table",
+      "label": "CORRECT",
+      "numeric": "none",
+      "gold": "Yes. Verizon's capital intensity ratio was approximately 2.774729. This means that it took approximately $2.77 of assets to generate $1 of revenue and thus, Verizon can be considered capital intensive.",
+      "answer": "Yes, Verizon is capital intensive. In FY 2022, capital expenditures were $23.1 billion, about 16.9% of $136,835 million in operating revenues. Net property, plant and equipment was $107,434 million, about 28.3% of $379,680 million in total assets, or about 67.7% when wireless licenses ($149,796 million) are included.",
+      "gold_numbers": [
+        "2.774729",
+        "$2.77",
+        "$1"
+      ],
+      "answer_numbers": [
+        "$23.1 billion",
+        "16.9%",
+        "$136,835 million",
+        "$107,434 million",
+        "28.3%",
+        "$379,680 million",
+        "67.7%",
+        "($149,796 million"
+      ]
+    }
+  ],
+  "correct_without_gold_context": {},
+  "overrides": [
+    {
+      "method": "A",
+      "id": "fb_01911",
+      "judge_label": "WRONG",
+      "label": "CORRECT"
+    },
+    {
+      "method": "B",
+      "id": "fb_01911",
+      "judge_label": "CORRECT",
+      "label": "CORRECT"
+    },
+    {
+      "method": "C2",
+      "id": "fb_01911",
+      "judge_label": "CORRECT",
+      "label": "CORRECT"
+    },
+    {
+      "method": "E",
+      "id": "fb_01911",
+      "judge_label": "WRONG",
+      "label": "CORRECT"
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_01911",
+      "judge_label": "CORRECT",
+      "label": "CORRECT"
+    }
+  ],
+  "judge_sample": [
+    {
+      "method": "C2",
+      "id": "fb_00720",
+      "question": "What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold": "Performance is not measured through gross margin",
+      "answer": "Gross margin is not a useful metric for American Express. It is a payments, card-issuing and lending business, and its results are presented as revenues net of interest expense, with no cost of goods sold or gross profit line shown. More relevant measures include total revenues net of interest expense (up 25% to $52,862 million in FY2022), provisions for credit losses and net income ($7.5 billion vs. $8.1 billion in FY2021).",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate states that gross margin is not a useful metric for American Express and explains why, which matches the gold answer that performance is not measured through gross margin. The extra figures do not contradict the gold answer."
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00464",
+      "question": "Is Boeing's business subject to cyclicality?",
+      "gold": "Yes, Boeing's business is subject to cyclicality due to its exposure to the airline industry which is a cyclical industry.",
+      "answer": "Yes. Boeing says it depends heavily on commercial airlines, and that the airline industry has historically been cyclical and very competitive, with significant profit swings. A significant deterioration in the economy, the airline industry or major customers' finances could reduce orders, revenues, profitability, cash flows and backlog.",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate answers yes and attributes the cyclicality to Boeing's dependence on the cyclical airline industry, which matches the gold answer. The extra detail about economic impacts does not contradict it."
+    },
+    {
+      "method": "C2",
+      "id": "fb_01911",
+      "question": "What was MGM's interest coverage ratio using FY2022 Adjusted EBIT as the numerator and annual Interest Expense as the denominator?",
+      "gold": "As adjusted EBIT is negative, coverage ratio is zero",
+      "answer": "About -3.25x, meaning earnings did not cover interest. This assumes Adjusted EBIT, which is not reported, equals Adjusted EBITDAR less D&A and rent: $3,497,254K - $3,482,050K - $1,950,566K = -$1,935,362K, divided by interest expense of $594,954K.",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate finds Adjusted EBIT to be negative and concludes that earnings did not cover interest, which is the substance of the gold answer. The gold states the ratio as zero because EBIT is negative, while the candidate reports the raw arithmetic result of about -3.25x. This is a difference in how a no-coverage result is expressed, not in the underlying conclusion."
+    },
+    {
+      "method": "A",
+      "id": "fb_01981",
+      "question": "Was American Express able to retain card members during 2022?",
+      "gold": "Yes",
+      "answer": "NOT FOUND",
+      "label": "NOT_FOUND",
+      "final_label": "NOT_FOUND",
+      "reason": "The gold answer is \"Yes\", but the candidate replied NOT FOUND, giving no answer to the question."
+    },
+    {
+      "method": "C1",
+      "id": "fb_00563",
+      "question": "From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?",
+      "gold": "Data Center",
+      "answer": "Data Center, with revenue up 64% from FY21 to FY22 (versus Gaming up 21% and Client down 10%)",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate names Data Center, which matches the gold answer. The added growth figures are extra detail and do not contradict it."
+    },
+    {
+      "method": "D",
+      "id": "fb_00685",
+      "question": "Are Best Buy's gross margins historically consistent (not fluctuating more than roughly 2% each year)? If gross margins are not a relevant metric for a company like this, then please state that and explain why.",
+      "gold": "Yes, the margins have been consistent, there has been a minor decline of 1.1% in gross margins between FY2022 and FY2023.",
+      "answer": "NOT FOUND",
+      "label": "NOT_FOUND",
+      "final_label": "NOT_FOUND",
+      "reason": "The candidate answered \"NOT FOUND\" and gave no conclusion on whether Best Buy's gross margins have been consistent, whereas the gold answer says they have, with a minor decline of 1.1% between FY2022 and FY2023."
+    },
+    {
+      "method": "D",
+      "id": "fb_00995",
+      "question": "What are the major products and services that AMD sells as of FY22?",
+      "gold": "AMD sells server microprocessors (CPUs) and graphics processing units (GPUs), data processing units (DPUs), Field Programmable Gate Arrays (FPGAs), and Adaptive System-on-Chip (SoC) products for data centers; CPUs, accelerated processing units (APUs) that integrate CPUs and GPUs, and chipsets for desktop and notebook personal computers; discrete GPUs, and semi-custom SoC products and development services; and embedded CPUs, GPUs, APUs, FPGAs, and Adaptive SoC products.",
+      "answer": "As of FY22, AMD sells:\n- **Processors and graphics:** x86 CPUs and GPUs (standalone or incorporated into APUs), chipsets, data center and professional GPUs, and embedded processors\n- **Custom and adaptive products:** semi-custom SoCs, FPGAs, Adaptive SoCs and data processing units (DPUs)\n- **Services and IP:** microprocessor and SoC development services and technology, and occasional sales or licensing of parts of its IP portfolio",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate covers all the key product and service categories in the gold answer: CPUs (including data center and embedded processors), GPUs, APUs, chipsets, DPUs, FPGAs, Adaptive SoCs, semi-custom SoCs and development services. It is organized by product type rather than by segment, and the extra mention of IP sales or licensing does not contradict the gold answer."
+    },
+    {
+      "method": "C2",
+      "id": "fb_01290",
+      "question": "Who are the primary customers of Boeing as of FY2022?",
+      "gold": "Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.",
+      "answer": "The pages provided point to two main groups: the U.S. government (89% of Boeing Defense, Space & Security (BDS) revenue in FY2022, including foreign military sales) and commercial aircraft customers, apparently airlines (Boeing Commercial Airplanes (BCA) segment revenue of $25,867 million). These pages do not explicitly rank Boeing's customers company-wide.",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate identifies the same two primary customer groups as the gold answer: the U.S. government and commercial airlines. The 40% share of total revenue was not asked for, and the candidate's 89% figure refers to BDS revenue only, so it does not contradict it. The hedging does not change the conclusion."
+    },
+    {
+      "method": "ORACLE",
+      "id": "fb_00216",
+      "question": "Does Verizon have a reasonably healthy liquidity profile based on its quick ratio for FY 2022? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "gold": "No. The quick ratio was approximately 0.54 for Verizon. It indicated that Verizon does not have a healthy liquidity profile.",
+      "answer": "No. Verizon's liquidity looks weak on this measure, with an FY 2022 quick ratio of about 0.54x: (cash $2,605M + net receivables $24,506M) / current liabilities $50,171M. This is below 1.0x and down from about 0.57x in FY 2021, so quick assets cover only a little over half of current liabilities. The ratio is relevant as a short-term liquidity test, but the balance sheet alone does not show operating cash flow or available credit, so it is not a complete assessment.",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate reaches the same conclusion as the gold answer: Verizon's liquidity is not healthy based on an FY 2022 quick ratio of about 0.54. Its added caveat that the ratio is not a complete assessment does not contradict that conclusion."
+    },
+    {
+      "method": "C1",
+      "id": "fb_01911",
+      "question": "What was MGM's interest coverage ratio using FY2022 Adjusted EBIT as the numerator and annual Interest Expense as the denominator?",
+      "gold": "As adjusted EBIT is negative, coverage ratio is zero",
+      "answer": "About 0.03x, taking Adjusted EBIT as Adjusted EBITDAR less depreciation and amortization: ($3,497,254K − $3,482,050K) = $15,204K, divided by $594,954K interest expense. The release does not report Adjusted EBIT, so this is a derived measure that still excludes $1,950,566K of rent expense; deducting rent as well would make the ratio negative (about −3.25x).",
+      "label": "WRONG",
+      "final_label": "WRONG",
+      "reason": "The gold answer says Adjusted EBIT is negative, so the coverage ratio is zero. The candidate's headline answer is about 0.03x, based on a positive Adjusted EBIT of $15,204K that excludes rent expense. It mentions a negative alternative (about -3.25x) only as a side note and does not adopt it. Its main conclusion therefore differs from the gold answer on the sign of Adjusted EBIT and the resulting ratio."
+    },
+    {
+      "method": "D",
+      "id": "fb_01079",
+      "question": "What are major acquisitions that AMCOR has done in FY2023, FY2022 and FY2021?",
+      "gold": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "answer": "NOT FOUND",
+      "label": "NOT_FOUND",
+      "final_label": "NOT_FOUND",
+      "reason": "The candidate answered \"NOT FOUND\" and gave none of the acquisitions listed in the gold answer."
+    },
+    {
+      "method": "C2",
+      "id": "fb_00799",
+      "question": "Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",
+      "gold": "The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump)",
+      "answer": "Improved slightly, from about 0.67x in FY2022 to 0.69x in FY2023, calculated as (current assets − inventories) ÷ current liabilities. It remains below 1.0x. The stricter version, (cash + trade receivables) ÷ current liabilities, also improved, from about 0.53x to 0.57x.",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate states the quick ratio improved slightly from about 0.67x in FY2022 to 0.69x in FY2023, which matches the gold answer's direction and values. The extra stricter ratio also shows improvement and does not contradict the conclusion."
+    },
+    {
+      "method": "D",
+      "id": "chart_15",
+      "question": "What were Johnson & Johnson MedTech's worldwide Vision sales in Q4 2022 (in $ millions)?",
+      "gold": "$1,145 million",
+      "answer": "$1,145 million",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate's value of $1,145 million exactly matches the gold answer for Q4 2022 worldwide Vision sales."
+    },
+    {
+      "method": "B",
+      "id": "chart_08",
+      "question": "As of December 31, 2022, how much of AES's recourse debt matures in 2025 (in $ millions)?",
+      "gold": "$900 million",
+      "answer": "$900 million",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate's value of $900 million matches the gold answer of $900 million for AES recourse debt maturing in 2025."
+    },
+    {
+      "method": "D",
+      "id": "fb_01351",
+      "question": "How much has the effective tax rate of American Express changed between FY2021 and FY2022?",
+      "gold": "The effective tax rate for American Express has changed/dropped from 24.6% in FY 2021 to 21.6% in FY 2022.",
+      "answer": "The effective tax rate decreased by 3.0 percentage points, from 24.6% in FY2021 to 21.6% in FY2022.",
+      "label": "CORRECT",
+      "final_label": "CORRECT",
+      "reason": "The candidate states the rate fell 3.0 percentage points, from 24.6% in FY2021 to 21.6% in FY2022, which matches the gold answer's values and direction."
+    }
+  ],
+  "examples": [
+    {
+      "id": "chart_03",
+      "why": "chart: pixels right, text not found",
+      "file": "results/examples/answer_chart_03.md"
+    },
+    {
+      "id": "fb_10420",
+      "why": "table: text right, pixels not found",
+      "file": "results/examples/answer_fb_10420.md"
+    },
+    {
+      "id": "fb_01319",
+      "why": "no question has E right with both B and C2 wrong; E right where C2 is not (B is right)",
+      "file": "results/examples/answer_fb_01319.md"
+    }
+  ]
+}
