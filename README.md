@@ -106,7 +106,11 @@ Company-filter setting only. Method E fuses B's and C2's stored top-20 rankings 
 
 ## Licence
 
-Our own code is MIT-licensed ([LICENSE](LICENSE)). The data in `data/` (questions, answers and evidence text derived from FinanceBench) stays under FinanceBench's CC BY-NC 4.0. Page images in `data/chart_pages/`, `results/examples/` and `results/figures/` are renders of the companies' public filings and slides, included for illustration; they are not covered by the MIT licence.
+The MIT licence in [LICENSE](LICENSE) covers the code written for this project: `methods/`, `eval/`, `data/scripts/` and the shell scripts. It does not cover:
+
+- the content of `data/` derived from FinanceBench (questions, answers and evidence text), which stays under FinanceBench's CC BY-NC 4.0 licence ([github.com/patronus-ai/financebench](https://github.com/patronus-ai/financebench));
+- the page images and crops rendered from the companies' public filings and slides (`data/chart_pages/`, `results/examples/*.png`, and `results/figures/example_*.png` and `.svg`), included for illustration;
+- third-party models and packages, which keep their own licences (see [Credits](#credits)).
 
 ## Credits
 
