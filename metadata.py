@@ -36,7 +36,7 @@ def company_from_question(question: str) -> str | None:
     text = question.lower()
     for company, names in ALIASES.items():
         for name in names:
-            if name in text:
+             if re.search(rf"\b{re.escape(name)}\b", text):
                 return company
     return None
 

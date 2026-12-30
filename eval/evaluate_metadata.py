@@ -1,19 +1,35 @@
-"""Score C2 retrieval with company metadata inferred from each question.
+"""Score retrieval with company metadata inferred from each question.
 
 This combines the two result files written by eval.score_retrieval:
 - questions whose company is found in the question use the company-filter row
 - questions naming no company use the open-corpus row
 
 That is exact for this method because docs_for_question returns the same
-company PDFs as the company-filter setting, or None for open search.
+company PDFs as the company-filter setting, or None for open search. The
+script fails loudly if that ever stops being true, instead of quietly
+copying a row that was built from the question's gold doc.
+
+Usage:
+    python -m eval.evaluate_metadata --variant c1
+    python -m eval.evaluate_metadata --variant c2
 """
 
+import argparse
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from metadata import company_from_question, docs_for_question
-from methods.common import DOCS, company_of
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from metadata import company_from_question, docs_for_question  # noqa: E402
+from methods.common import DOCS, company_of  # noqa: E402
+
+FILES = {
+    "c1": "C1_pixelrag.jsonl",
+    "c2": "C2_pixelrag_lora.jsonl",
+}
 
 
 def load_jsonl(path):
@@ -59,15 +75,21 @@ def show(name, rows):
 
 
 def main():
-    questions_data = json.loads(Path("data/questions.json").read_text())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--variant", choices=sorted(FILES), required=True)
+    args = parser.parse_args()
+    label = args.variant.upper()
+    filename = FILES[args.variant]
+
+    questions_data = json.loads((ROOT / "data/questions.json").read_text())
     questions = (
         questions_data["questions"]
         if isinstance(questions_data, dict)
         else questions_data
     )
-    open_rows = load_jsonl("results/retrieval/C2_pixelrag_lora.jsonl")
+    open_rows = load_jsonl(ROOT / "results/retrieval" / filename)
     company_rows = load_jsonl(
-        "results/retrieval/company_filter/C2_pixelrag_lora.jsonl"
+        ROOT / "results/retrieval/company_filter" / filename
     )
 
     assert len(questions) == 60, len(questions)
@@ -85,13 +107,14 @@ def main():
         found = company_from_question(question["question"])
         docs = docs_for_question(question["question"])
 
+        assert found in (None, expected), (
+            f"{qid}: extracted {found}, expected {expected}; "
+            "refusing to score a wrong-company filter"
+        )
         if found is None:
             extraction["none"] += 1
-        elif found == expected:
-            extraction["correct"] += 1
         else:
-            extraction["wrong"] += 1
-            print("WRONG COMPANY", qid, "expected", expected, "found", found)
+            extraction["correct"] += 1
 
         if docs is None:
             chosen = dict(open_rows[qid])
@@ -106,15 +129,10 @@ def main():
             )
         else:
             searched = company_rows[qid].get("searched_docs", [])
-            if set(docs) != set(searched):
-                print(
-                    "DOC MISMATCH",
-                    qid,
-                    "metadata docs",
-                    docs,
-                    "company-filter docs",
-                    searched,
-                )
+            assert set(docs) == set(searched), (
+                f"{qid}: metadata docs {docs} != company-filter docs "
+                f"{searched}; refusing to copy the company-filter row"
+            )
             chosen = dict(company_rows[qid])
 
         chosen["setting"] = "metadata"
@@ -129,26 +147,26 @@ def main():
         f"wrong {extraction['wrong']}/60,",
         f"none {extraction['none']}/60",
     )
-    show("C2 open", list(open_rows.values()))
-    show("C2 company filter", list(company_rows.values()))
-    show("C2 metadata", metadata_rows)
+    show(f"{label} open", list(open_rows.values()))
+    show(f"{label} company filter", list(company_rows.values()))
+    show(f"{label} metadata", metadata_rows)
 
     for question_type in ("text", "table", "chart"):
-        show(f"C2 metadata {question_type}", by_type[question_type])
+        show(f"{label} metadata {question_type}", by_type[question_type])
 
     wrong_top = sum(
         company_of(row["hits"][0]["doc"]) != row["expected_company"]
         for row in metadata_rows
     )
-    print(f"C2 metadata top page from another company: {wrong_top} of 60")
+    print(f"{label} metadata top page from another company: {wrong_top} of 60")
     print("fallback questions (id, type, open hit@5, company hit@5):", fallback)
 
-    out = Path("results/retrieval/metadata/C2_pixelrag_lora.jsonl")
+    out = ROOT / "results/retrieval/metadata" / filename
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(
         "".join(json.dumps(row) + "\n" for row in metadata_rows)
     )
-    print(f"wrote {len(metadata_rows)} results to {out}")
+    print(f"wrote {len(metadata_rows)} results to {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

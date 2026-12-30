@@ -1,11 +1,26 @@
-"""Verify metadata retrieval live against the combined result rows."""
+"""Verify metadata retrieval live against the combined result rows.
 
+Usage:
+    python -m eval.verify_metadata_live --variant c1
+    python -m eval.verify_metadata_live --variant c2
+"""
+
+import argparse
 import json
+import sys
 import time
 from pathlib import Path
 
-from metadata import docs_for_question
-from methods.pixelrag.pixelrag_c import retrieve
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from metadata import docs_for_question  # noqa: E402
+from methods.pixelrag.pixelrag_c import retrieve  # noqa: E402
+
+FILES = {
+    "c1": "C1_pixelrag.jsonl",
+    "c2": "C2_pixelrag_lora.jsonl",
+}
 
 
 def load_jsonl(path):
@@ -20,14 +35,18 @@ def load_jsonl(path):
 
 
 def main():
-    questions_data = json.loads(Path("data/questions.json").read_text())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--variant", choices=sorted(FILES), required=True)
+    args = parser.parse_args()
+
+    questions_data = json.loads((ROOT / "data/questions.json").read_text())
     questions = (
         questions_data["questions"]
         if isinstance(questions_data, dict)
         else questions_data
     )
     expected_rows = load_jsonl(
-        "results/retrieval/metadata/C2_pixelrag_lora.jsonl"
+        ROOT / "results/retrieval/metadata" / FILES[args.variant]
     )
 
     exact = 0
@@ -38,7 +57,9 @@ def main():
 
     for index, question in enumerate(questions, start=1):
         docs = docs_for_question(question["question"])
-        hits = retrieve(question["question"], k=5, variant="c2", docs=docs)
+        hits = retrieve(
+            question["question"], k=5, variant=args.variant, docs=docs
+        )
         live = [(hit["doc"], hit["page"]) for hit in hits]
         expected = [
             (hit["doc"], hit["page"])
